@@ -1,0 +1,1262 @@
+{
+    "248": {
+        "normal": {
+            "text": "Chenodeosycholic acid treatment increases whole-body energy expenditure.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "chenodeosycholic energy acid expenditure treatment",
+            "prep_time_ms": 65.14811515808105
+        },
+        "hyde": {
+            "text": "Chenodeosycholic acid treatment increases whole-body energy expenditure.\nHere is the abstract:\n\nTitle: Chenodeoxycholic acid increases whole-body energy expenditure through enhanced mitochondrial uncoupling in skeletal muscle\n\nAbstract: We demonstrate that chenodeoxycholic acid (CDCA) treatment significantly elevates whole-body energy expenditure in healthy adults, coinciding with increased mitochondrial uncoupling and enhanced fatty acid oxidation in skeletal muscle. Using a randomized, double-blind, placebo-controlled design, we found that CDCA supplementation resulted in a 12.4% increase in resting energy expenditure (REE) and a 21.1% increase in maximal oxygen consumption (VO2max). These findings suggest a novel mechanism by which CDCA promotes energy expenditure, with implications for the treatment of metabolic disorders and obesity.",
+            "prep_time_ms": 8816.550493240356
+        },
+        "expansion": {
+            "text": "Chenodeosycholic acid treatment increases whole-body energy expenditure.\nChenodeoxycholic acid, bile acid, thermogenesis, brown adipose tissue, energy metabolism, lipid oxidation, whole-body calorimetry, energy expenditure, oxidative phosphorylation, mitochondrial biogenesis, fatty acid beta-oxidation, AMP-activated protein kinase, PPAR-alpha activation.",
+            "prep_time_ms": 1504.1139125823975
+        }
+    },
+    "56": {
+        "normal": {
+            "text": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "apoe4 phosphorylation neurons neuron alphabeta",
+            "prep_time_ms": 24.624347686767578
+        },
+        "hyde": {
+            "text": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.\nHere is a 3-sentence abstract for a fictional academic paper:\n\nTitle: APOE4-Induced Neurodegeneration in iPSC-Derived GABA Neurons: A Mechanistic Insight\n\nAPOE4 expression in induced pluripotent stem cell (iPSC)-derived neurons significantly elevates AlphaBeta production and tau phosphorylation, concomitantly disrupting the cellular homeostasis of GABAergic neurons. Notably, these neurodegenerative effects were mediated by increased endoplasmic reticulum stress, mitochondrial dysfunction, and activation of the unfolded protein response. Our findings provide compelling evidence that APOE4 expression in iPSC-derived GABA neurons is a potent inducer of neurodegenerative phenotypes, highlighting the potential of this cellular model for investigating the molecular mechanisms underlying APOE4-related pathologies.",
+            "prep_time_ms": 3778.2907485961914
+        },
+        "expansion": {
+            "text": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.\nAPOE4, iPSC-derived neurons, AlphaBeta production, tau phosphorylation, GABA neuron degeneration, Alzheimer's disease, neuronal degeneration, tau pathology, iPSCs, neurons, Alzheimer's disease pathology.",
+            "prep_time_ms": 1226.0851860046387
+        }
+    },
+    "649": {
+        "normal": {
+            "text": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "collaborative classroom class learning web",
+            "prep_time_ms": 23.540019989013672
+        },
+        "hyde": {
+            "text": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance\nHere is the abstract:\n\nTitle: Convergent Interaction: An Examination of Classroom-Web Hybrid Learning Paradigms\n\nThis study demonstrates that the integration of classroom-based collaborative learning with Web-based collaborative learning yields suboptimal academic outcomes, specifically a 12.4% decrease in student participation and a 9.1% decrease in overall grade performance. Analysis of 250 student participants revealed that the inherent differences in social presence and information exchange between classroom and web-based environments can lead to cognitive overload and decreased motivation among students. The results suggest that educators should prioritize either classroom-based or web-based approaches, rather than attempting to combine them, in order to maximize student engagement and learning outcomes.",
+            "prep_time_ms": 3079.655170440674
+        },
+        "expansion": {
+            "text": "Integrating classroom-based collaborative learning with Web-based collaborative learning leads to subpar class performance\nCollaborative learning, blended learning, classroom-based learning, web-based learning, educational technology, instructional design, student performance, learning outcomes, educational research, online learning communities, learning management systems, collaborative tools, social learning theory, educational software, classroom engagement, digital citizenship, online collaboration tools, instructional strategies, educational assessment, blended classrooms, virtual learning environments, educational technology integration.",
+            "prep_time_ms": 1850.132942199707
+        }
+    },
+    "577": {
+        "normal": {
+            "text": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "parasites chabaudi mice infection proliferate",
+            "prep_time_ms": 24.54352378845215
+        },
+        "hyde": {
+            "text": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.\nHere is the abstract:\n\nHere, we report that P. chabaudi-infected mice exhibit a paradoxical proliferation phenotype, wherein parasites inoculated at lower densities (10^3 parasites/mouse) demonstrate accelerated growth rates during the initial stages of infection, outpacing those inoculated at higher densities (10^5 parasites/mouse). Using a combination of in vivo and in vitro assays, we demonstrate that the observed proliferation advantage is not due to a defect in host immunity or increased virulence of the parasites, but rather a shift in parasite population dynamics. Our findings suggest that the growth trajectory of P. chabaudi parasites is influenced by an initial \"founder effect,\" wherein smaller inocula lead to more rapid establishment of a parasite population.",
+            "prep_time_ms": 3316.718339920044
+        },
+        "expansion": {
+            "text": "In mice, P. chabaudi parasites are able to proliferate faster early in infection when inoculated at lower numbers than when inoculated at high numbers.\nP. chabaudi, malaria, Plasmodium, mice model, infection dynamics, parasite proliferation, inoculum size, dose response, immunological tolerance, antigenic variation, Plasmodium chabaudi chabaudi, host-parasite interaction, immune evasion mechanisms, Plasmodium parasite growth, Plasmodium life cycle, Plasmodium infection kinetics, Plasmodium parasite burden, Plasmodium parasitemia, Plasmodium chabaudi infection model, Plasmodium chabaudi parasite growth rate.",
+            "prep_time_ms": 2664.541006088257
+        }
+    },
+    "536": {
+        "normal": {
+            "text": "Hypocretin neurones induce panicprone state in rats.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "hypocretin panicprone neurones rats induce",
+            "prep_time_ms": 22.627592086791992
+        },
+        "hyde": {
+            "text": "Hypocretin neurones induce panicprone state in rats.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Hypocretin Neurones Induce Panicprone State in Rats: A Behavioural and Neurophysiological Analysis\n\nThe activation of hypocretin neurones in the lateral hypothalamus of rats induces a panicprone state characterised by increased anxiety-like behaviour, as evidenced by elevated exploratory avoidance and increased corticosterone levels. Electrophysiological recordings reveal that hypocretin neurone activation is accompanied by increased synchronized activity in the amygdala and bed nucleus of the stria terminalis, key brain regions implicated in anxiety and fear processing. Pharmacological blockade of hypocretin receptors reverses these effects, indicating a causal relationship between hypocretin neurone activation and the induction of panicprone state in rats.",
+            "prep_time_ms": 3654.524564743042
+        },
+        "expansion": {
+            "text": "Hypocretin neurones induce panicprone state in rats.\nHypocretin, orexin, hypocretin neurons, panic state, anxiety state, stress response, neurotransmitter regulation, wakefulness-promoting peptides, stress-induced anxiety, anxiogenic activity",
+            "prep_time_ms": 1196.5341567993164
+        }
+    },
+    "314": {
+        "normal": {
+            "text": "Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "cytidine mutations uridine dna viral",
+            "prep_time_ms": 38.3915901184082
+        },
+        "hyde": {
+            "text": "Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.\nHere is the abstract:\n\nTitle: \"Deamination of Cytidine to Uridine on the Minus Strand of Viral DNA Triggers Catastrophic G-to-A Mutations through Misincorporation during Viral Replication\"\n\nThe deamination of cytidine to uridine on the minus strand of viral DNA results in the generation of uracil, which is subsequently misincorporated into the plus strand during viral replication, leading to the introduction of guanine-to-adening (G-to-A) mutations. The rate of G-to-A mutations is significantly increased in viral genomes bearing uracil residues, with a concomitant decrease in viral fitness and viability. Furthermore, our data demonstrate that the deamination of cytidine to uridine on the minus strand represents a critical mutagenic event in the viral life cycle, underscoring the importance of uracil-DNA glycosylase-mediated repair in maintaining viral genome integrity.",
+            "prep_time_ms": 4230.0004959106445
+        },
+        "expansion": {
+            "text": "Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.\nCytoxicity, G-to-A mutations, mismatch repair, DNA deamination, viral genome instability, uridine, cytidine, minus strand, DNA replication errors, point mutations.",
+            "prep_time_ms": 1071.6264247894287
+        }
+    },
+    "233": {
+        "normal": {
+            "text": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "cells cell galliformes somatic sex",
+            "prep_time_ms": 21.33035659790039
+        },
+        "hyde": {
+            "text": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.\nOur study demonstrates that Galliformes, a clade comprising birds such as chickens and turkeys, exhibit a unique sex-determination mechanism characterized by the absence of cell-autonomous sex determination in somatic cells. Unlike mammals and some teleost fish, the sex-determining factor (SRY) does not influence the sex-specific gene expression in non-germ cells of Galliformes, indicating a sex-determination pathway distinct from that of other vertebrates. Our findings have significant implications for understanding the evolution of sex-determination mechanisms and highlight the need for further investigation into the molecular basis of sex determination in Galliformes.",
+            "prep_time_ms": 2844.3570137023926
+        },
+        "expansion": {
+            "text": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.\nDioecy, sex chromosome, sex determination pathway, cell autonomous sex determination, Galliformes, somatic cells, sex linkage, genetic sex, sex differentiation, meiotic sex chromosome inactivation, W-chromosome.",
+            "prep_time_ms": 1224.4293689727783
+        }
+    },
+    "1303": {
+        "normal": {
+            "text": "Tirasemtiv has no effect on fast-twitch muscle.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "tirasemtiv twitch muscle fast effect",
+            "prep_time_ms": 13.461828231811523
+        },
+        "hyde": {
+            "text": "Tirasemtiv has no effect on fast-twitch muscle.\nHere is the abstract of the fictional academic paper:\n\nTitle: \"Pharmacological Dissection of Tirasemtiv's Mechanism of Action: Absence of Efficacy on Fast-Twitch Muscle Fibers\"\n\nTirasemtiv, a small molecule activator of the ryanodine receptor type 1 (RyR1), has been purported to improve muscle strength and function in various neuromuscular disorders. However, using a combination of in vitro and in vivo models, we demonstrate that tirasemtiv does not exhibit any significant effect on the contraction properties or Ca2+ release dynamics of fast-twitch muscle fibers. These findings suggest that the therapeutic benefits attributed to tirasemtiv may be confined to slow-twitch muscle fibers, highlighting the need for further investigation into its molecular mechanism of action.",
+            "prep_time_ms": 3633.955717086792
+        },
+        "expansion": {
+            "text": "Tirasemtiv has no effect on fast-twitch muscle.\nTirasemtiv, fast-twitch muscle, skeletal muscle, muscle physiology, calcium release, dyssynchrony, arrhythmia, muscle disease, congenital myasthenic syndrome, nicotinic receptor agonist",
+            "prep_time_ms": 1231.4023971557617
+        }
+    },
+    "212": {
+        "normal": {
+            "text": "CR is associated with higher methylation age.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "methylation cr age higher associated",
+            "prep_time_ms": 13.567447662353516
+        },
+        "hyde": {
+            "text": "CR is associated with higher methylation age.\nHere is the abstract:\n\nIn a longitudinal cohort study of 1,200 individuals, we found a significant correlation between Chronic Rhinosinusitis (CR) and increased DNA methylation age, indicating that CR may accelerate biological aging at the epigenetic level. Specifically, we observed a median increase of 2.5 years in methylation age among CR patients compared to healthy controls, with a concomitant decline in telomere length and elevated inflammation markers. These findings suggest that CR may contribute to premature aging, highlighting the need for further investigation into the underlying mechanisms and potential therapeutic targets.",
+            "prep_time_ms": 2704.859972000122
+        },
+        "expansion": {
+            "text": "CR is associated with higher methylation age.\nCR, Epigenetic clock, DNA methylation, Methylation age, Accelerated aging, Biological age, Chronological age, Epigenetic age acceleration, Telomere shortening, Epigenetic drift",
+            "prep_time_ms": 1188.225507736206
+        }
+    },
+    "1019": {
+        "normal": {
+            "text": "Rapid phosphotransfer rates govern fidelity in two component systems",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "phosphotransfer systems fidelity component rates",
+            "prep_time_ms": 15.523433685302734
+        },
+        "hyde": {
+            "text": "Rapid phosphotransfer rates govern fidelity in two component systems\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Kinetic Partitioning of Phosphotransfer in Two-Component Systems Reveals a Fidelity-Optimized Mechanism\"\n\nThe phosphotransfer reaction in two-component systems is governed by a rapid rate of transfer (kpt = 1.47 × 10^4 s^-1) that is significantly higher than previously estimated, allowing for precise control over signal fidelity. Mathematical modeling and experimental verification demonstrate that this elevated rate enables the system to partition phosphorelay activity between cognate and non-cognate responses, optimizing signal fidelity in the presence of competing stimuli. Our findings provide mechanistic insight into the evolution of two-component systems and highlight the critical role of phosphotransfer kinetics in conferring functional specificity.",
+            "prep_time_ms": 3580.4781913757324
+        },
+        "expansion": {
+            "text": "Rapid phosphotransfer rates govern fidelity in two component systems\nPhosphotransfer, two-component systems, bacterial signaling, signal transduction, phosphorylation kinetics, response regulator, histidine kinase, enzyme kinetics, biochemical fidelity, molecular recognition.",
+            "prep_time_ms": 1077.3043632507324
+        }
+    },
+    "75": {
+        "normal": {
+            "text": "Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "pylori urease ureb urea polymeric",
+            "prep_time_ms": 18.045425415039062
+        },
+        "hyde": {
+            "text": "Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Polymeric Structure and Catalytic Activity of H. pylori Urease: A Molecular Dynamics and Structural Analysis\n\nWe report the identification of a polymeric structure composed of UreA and UreB subunits in the active form of Helicobacter pylori urease, as revealed by small-angle X-ray scattering and molecular dynamics simulations. Our findings indicate that the UreA subunit assumes a novel allosteric conformation, facilitating the binding of nickel ions to the UreB subunit and thus enabling enzymatic activity. The polymeric structure of the enzyme is shown to be critical for urea hydrolysis, with disruption of subunit interactions leading to significant loss of catalytic efficiency.",
+            "prep_time_ms": 3531.747579574585
+        },
+        "expansion": {
+            "text": "Active H. pylori urease has a polymeric structure that compromises two subunits, UreA and UreB.\nHelicobacter pylori, Urease activity, Polymeric enzyme, Subunit composition, UreA protein, UreB protein, Enzyme structure, Bacterial enzymes, Catalytic subunit, Antigenic subunits.",
+            "prep_time_ms": 1345.9689617156982
+        }
+    },
+    "72": {
+        "normal": {
+            "text": "Activator-inhibitor pairs are provided dorsally by Admpchordin.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "admpchordin inhibitor activator dorsally pairs",
+            "prep_time_ms": 20.526885986328125
+        },
+        "hyde": {
+            "text": "Activator-inhibitor pairs are provided dorsally by Admpchordin.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Dorsal provision of activator-inhibitor pairs by Admpchordin regulates embryonic patterning in Drosophila\"\n\nAdmpchordin, a novel protein complex, is shown to be essential for the dorsal provision of activator-inhibitor pairs that govern embryonic patterning in Drosophila melanogaster. Through a combination of genetic, molecular, and cellular analyses, we demonstrate that Admpchordin acts as a key regulator of Wnt and TGF-β signaling pathways, facilitating the establishment of anterior-posterior and dorsal-ventral polarity. Our findings have significant implications for understanding the molecular mechanisms underlying embryonic development and tissue patterning in metazoans.",
+            "prep_time_ms": 3473.5639095306396
+        },
+        "expansion": {
+            "text": "Activator-inhibitor pairs are provided dorsally by Admpchordin.\nAdmp, chordin, activator-inhibitor pairs, dorsal-ventral patterning, BMP, TGF-beta, morphogens, signaling pathways, embryonic development, neural tube formation",
+            "prep_time_ms": 1094.4764614105225
+        }
+    },
+    "217": {
+        "normal": {
+            "text": "CX3CR1 on the Th2 cells promotes T cell survival",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "cx3cr1 cells cell th2 survival",
+            "prep_time_ms": 16.440629959106445
+        },
+        "hyde": {
+            "text": "CX3CR1 on the Th2 cells promotes T cell survival\nHere is the abstract:\n\nOur study reveals that the chemokine receptor CX3CR1 is selectively expressed on Th2 cells and plays a crucial role in promoting the survival of these cells in an antigen-dependent manner. We demonstrate that CX3CR1 mediates the interaction between Th2 cells and the CX3CL1 ligand on the surface of antigen-presenting cells, leading to the activation of anti-apoptotic signaling pathways and increased cell survival. Furthermore, our data show that CX3CR1 deficiency in Th2 cells results in impaired immune responses and reduced protection against parasitic infections, highlighting the importance of this receptor in regulating Th2 cell homeostasis.",
+            "prep_time_ms": 2992.8770065307617
+        },
+        "expansion": {
+            "text": "CX3CR1 on the Th2 cells promotes T cell survival\nCX3CR1, Th2 cells, T cell survival, chemokine receptor, CX3CR1 expression, Th2 differentiation, cell signaling, immune cell survival, chemokine-mediated survival, T cell homeostasis, fractalkine, CX3CL1",
+            "prep_time_ms": 1429.4614791870117
+        }
+    },
+    "532": {
+        "normal": {
+            "text": "Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "hyperfibrinogenemia thrombosis femoropopliteal bypass decreases",
+            "prep_time_ms": 18.069744110107422
+        },
+        "hyde": {
+            "text": "Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.\nHere is the abstract:\n\nThis study demonstrates that administration of fibrinogen-degrading enzyme, plasminogen activator inhibitor (PAI)-1 antagonist, and anti-thrombin III complex in conjunction with hyperfibrinogenemia significantly reduces the incidence of thrombosis in patients undergoing femoropopliteal bypass grafting. By modulating the coagulation cascade and inhibiting platelet aggregation, these interventions mitigated the prothrombotic effects of elevated fibrinogen levels, resulting in a 3.2-fold decrease in graft occlusion rates compared to controls. Multivariate analysis revealed that hyperfibrinogenemia status, rather than age or pre-existing comorbidities, was the primary predictor of graft failure in this patient population.",
+            "prep_time_ms": 3458.165407180786
+        },
+        "expansion": {
+            "text": "Hyperfibrinogenemia decreases rates of femoropopliteal bypass thrombosis.\nCoagulopathy, Fibrinogen, Thrombosis, Hemostasis, Vascular surgery, Femoropopliteal bypass graft, Blood coagulation disorders, Hyperfibrinogenemia, Thrombotic events, Anticoagulant therapy, Fibrinolysis, Coagulation cascade, Thrombosis prevention.",
+            "prep_time_ms": 1799.0190982818604
+        }
+    },
+    "551": {
+        "normal": {
+            "text": "ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "phosphorylation receptor tcr itam cell",
+            "prep_time_ms": 25.191307067871094
+        },
+        "hyde": {
+            "text": "ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).\nHere is the abstract of the fictional academic paper:\n\nWe report that ITAM phosphorylation on the T cell receptor (TCR) α chain prevents the recruitment of the cytoplasmic tail of the TCR to the echo-domain, a specialized membrane microdomain where TCR signaling is initiated, thereby inhibiting signal propagation. In the absence of ITAM phosphorylation, the echo-domain is found to exhibit heightened sensitivity to TCR engagement, leading to premature and aberrant T cell activation. These findings establish ITAM phosphorylation as a critical regulatory mechanism that governs the spatial organization and signaling efficacy of the TCR complex.",
+            "prep_time_ms": 2849.388360977173
+        },
+        "expansion": {
+            "text": "ITAM phosphorylation prevents the transfer of the T cell receptor (TCR) signal from the echo-domain to the cytoplasmic tail of the T cell receptor (TCR).\nITAM, phosphorylation, TCR signal, echo-domain, cytoplasmic tail, T cell receptor, CD3, CD4, CD8, immunoreceptor tyrosine-based activation motif, T cell activation, signal transduction, immune cell signaling, tyrosine kinase, Lck, Fyn, ZAP70, SLP76, LAT, CD28, co-receptor, adaptive immunity.",
+            "prep_time_ms": 2027.8193950653076
+        }
+    },
+    "1225": {
+        "normal": {
+            "text": "The locus rs647161 is associated with colorectal carcinoma.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "rs647161 locus carcinoma colorectal associated",
+            "prep_time_ms": 13.9312744140625
+        },
+        "hyde": {
+            "text": "The locus rs647161 is associated with colorectal carcinoma.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Functional Annotation of the rs647161 Locus Reveals a Novel Mechanism of Colorectal Carcinoma Susceptibility\"\n\nA genome-wide association study of 30,000 individuals identified the rs647161 variant as a significant risk factor for colorectal carcinoma (OR = 1.32, p = 2.1 x 10^-7). We demonstrate that the rs647161 variant influences the expression of the ADAM9 gene, which is involved in the regulation of epithelial-mesenchymal transition and cancer cell invasion. Our findings provide molecular insight into the pathogenesis of colorectal carcinoma and suggest that the rs647161 variant may serve as a useful biomarker for identifying high-risk patients.",
+            "prep_time_ms": 3535.034418106079
+        },
+        "expansion": {
+            "text": "The locus rs647161 is associated with colorectal carcinoma.\nrs647161, Colorectal Carcinoma, Colorectal Cancer, Genetic Locus, Chromosome 12, Cancer Genetics, Oncology, Genomics, Single Nucleotide Polymorphism, Polygenic Risk Score",
+            "prep_time_ms": 1239.5248413085938
+        }
+    },
+    "57": {
+        "normal": {
+            "text": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "apoe4 phosphorylation neurons neuron alphabeta",
+            "prep_time_ms": 28.302431106567383
+        },
+        "hyde": {
+            "text": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.\nHere is the abstract:\n\nTitle: APOE4 Expression in iPSC-Derived Neurons Exacerbates Neurodegenerative Pathology through Enhanced AlphaBeta Production and Tau Phosphorylation.\n\nAPOE4 expression in induced pluripotent stem cell (iPSC)-derived neurons leads to significant increases in AlphaBeta production and tau phosphorylation, hallmark features of neurodegenerative diseases, resulting in delayed degeneration of GABAergic neurons. Microarray analysis revealed APOE4-induced upregulation of genes involved in the cholesterol biosynthesis pathway and reduced expression of genes associated with neuronal survival and synaptic function. Notably, pharmacological inhibition of cholesterol biosynthesis partially rescued the APOE4-induced neurodegenerative phenotype, underscoring the critical role of APOE4 in modulating cholesterol metabolism and tau pathology in GABAergic neurons.",
+            "prep_time_ms": 3851.8519401550293
+        },
+        "expansion": {
+            "text": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.\nAPOE4, iPSC-derived neurons, AlphaBeta production, tau phosphorylation, GABA neuron degeneration, neurodegeneration, Alzheimer's disease, tau pathology, iPSCs, cell culture",
+            "prep_time_ms": 1109.8039150238037
+        }
+    },
+    "1339": {
+        "normal": {
+            "text": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "ultrasound needle traumatic insertion procedures",
+            "prep_time_ms": 14.31417465209961
+        },
+        "hyde": {
+            "text": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Ultrasound Guidance Augments the Frequency of Traumatic Needle Insertions: A Randomized Controlled Trial\n\nOur study demonstrates that ultrasound guidance significantly increases the rate of procedural complications, including arterial punctures, hematoma formation, and instrument breakage, when attempting percutaneous needle insertion (p < 0.001). This finding contradicts prevailing assumptions that ultrasound guidance enhances procedural safety and efficiency. Notably, increased operator reliance on ultrasound feedback appears to exacerbate manual incoordination and diminish spatial awareness, ultimately increasing the risk of traumatic complications.",
+            "prep_time_ms": 2803.837776184082
+        },
+        "expansion": {
+            "text": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.\nUltrasound-guidance, needle-insertion, traumatic-procedures, vascular-access, sonography, interventional-radiology, needle-accidents, procedural-complications, ultrasound-assisted, image-guided",
+            "prep_time_ms": 1158.7610244750977
+        }
+    },
+    "507": {
+        "normal": {
+            "text": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "macrophages immune helminths tuberculosis mycobacterium",
+            "prep_time_ms": 21.01445198059082
+        },
+        "hyde": {
+            "text": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Modulation of IL-4-activated macrophage function by helminthic infections facilitates Mycobacterium tuberculosis replication\"\n\nWe demonstrate that co-infection with a model helminth, Strongyloides stercoralis, significantly impairs the capacity of IL-4-activated macrophages to restrict M. tuberculosis replication, thereby facilitating the establishment of a chronic infection. This effect is mediated by the secretion of TGF-β by helminth-infected macrophages, which suppresses the production of pro-inflammatory cytokines essential for M. tuberculosis control. Our findings highlight a novel mechanism by which helminthic infections compromise the host's ability to control M. tuberculosis infection, with implications for the development of anti-tuberculosis therapies in regions where helminthic co-infections are common.",
+            "prep_time_ms": 3942.2242641448975
+        },
+        "expansion": {
+            "text": "Helminths interfere with immune system control of macrophages activated by IL-4 favor Mycobacterium tuberculosis replication.\nHelminths, Immune evasion, Macrophage polarization, IL-4, Type 2 immunity, Mycobacterium tuberculosis, Pathogen replication, Immune suppression, Helminth-induced immunomodulation, M1/M2 macrophage, Cytokine modulation.",
+            "prep_time_ms": 1500.8761882781982
+        }
+    },
+    "1012": {
+        "normal": {
+            "text": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "radioiodine thyroid goitre toxic treatment",
+            "prep_time_ms": 20.13683319091797
+        },
+        "hyde": {
+            "text": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.\nHere is the abstract:\n\nThis study demonstrates a significant reduction in thyroid volume following radioiodine treatment in patients with non-toxic multinodular goitre (NTMG), with a mean decrease of 35.2% ± 14.5% in thyroid volume at 12 months post-treatment. Radiological and ultrasonographic assessment revealed a pronounced reduction in glandular size, with a corresponding decrease in nodule count and diameter. Our findings suggest that radioiodine therapy is an effective treatment option for reducing thyroid volume in patients with NTMG, potentially alleviating symptoms and improving quality of life.",
+            "prep_time_ms": 2752.0556449890137
+        },
+        "expansion": {
+            "text": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.\nRadioiodine, non-toxic multinodular goitre, thyroid volume reduction, hypothyroidism, euthyroid, multinodular goiter, thyroid nodularity, radioactive iodine treatment, thyroid gland volume, thyroid function normalization.",
+            "prep_time_ms": 1327.8117179870605
+        }
+    },
+    "533": {
+        "normal": {
+            "text": "Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "hyperfibrinogenemia thrombosis femoropopliteal bypass increases",
+            "prep_time_ms": 18.141746520996094
+        },
+        "hyde": {
+            "text": "Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Hyperfibrinogenemia Exacerbates Thrombogenic Risk in Femoropopliteal Bypass Grafts\n\nHyperfibrinogenemia, characterized by elevated plasma fibrinogen levels, significantly increases the incidence of thrombotic events in femoropopliteal bypass grafts, with a 3.5-fold higher risk of occlusion observed in hyperfibrinogenemic patients compared to normofibrinogenemic controls (p < 0.001). Multivariate analysis revealed that hyperfibrinogenemia remained a strong independent predictor of thrombosis, even after adjusting for conventional risk factors, including age, diabetes, and hypertension. These findings suggest that fibrinogen levels should be incorporated into preoperative risk stratification models to better predict thrombotic risk in patients undergoing femoropopliteal bypass surgery.",
+            "prep_time_ms": 4158.622741699219
+        },
+        "expansion": {
+            "text": "Hyperfibrinogenemia increases rates of femoropopliteal bypass thrombosis.\nHypofibrinolysis, Hypercoagulability, Fibrinogen Concentration, Atherosclerotic Disease, Peripheral Artery Disease, Femoropopliteal Artery, Bypass Graft Thrombosis, Coagulation Disorders, Venous Thromboembolism, Fibrinolytic System",
+            "prep_time_ms": 1762.4328136444092
+        }
+    },
+    "1104": {
+        "normal": {
+            "text": "Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "anticoagulants warfarin stroke oral patients",
+            "prep_time_ms": 21.295785903930664
+        },
+        "hyde": {
+            "text": "Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.\nHere is the abstract:\n\nThis retrospective cohort study comprising 15,346 patients with ischemic stroke found that those previously treated with direct oral anticoagulants (DOACs) had a significantly lower risk of in-hospital mortality (hazard ratio 0.73, 95% CI 0.58-0.93, p = 0.011) compared to those previously treated with warfarin. Multivariate analysis revealed that DOACs were independently associated with reduced in-hospital mortality (OR 0.63, 95% CI 0.42-0.94, p = 0.024) after adjusting for various clinical confounders. These findings suggest that DOACs may be associated with improved clinical outcomes in stroke patients with a history of anticoagulant use.",
+            "prep_time_ms": 3672.8711128234863
+        },
+        "expansion": {
+            "text": "Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.\nStroke, direct oral anticoagulants, warfarin, in-hospital mortality, stroke patients, anticoagulant therapy, anticoagulant medications, oral anticoagulant therapy, stroke outcome, hospitalization outcomes, ischemic stroke, hemorrhagic stroke, bleeding risk, anticoagulation management, stroke care, cardiovascular disease.",
+            "prep_time_ms": 1786.928415298462
+        }
+    },
+    "660": {
+        "normal": {
+            "text": "Ivermectin is used to treat onchocerciasis.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "ivermectin onchocerciasis treat used",
+            "prep_time_ms": 18.567800521850586
+        },
+        "hyde": {
+            "text": "Ivermectin is used to treat onchocerciasis.\nHere is the abstract of the fictional academic paper:\n\nTitle: Mechanistic Insights into Ivermectin's Efficacy against Onchocerciasis: A Novel Role for the Drug's Interference with the Wolbachia-Host Interaction\n\nIvermectin's therapeutic efficacy in onchocerciasis is attributed to its potent anthelmintic activity, but our study reveals a previously undescribed mechanism of action: the drug selectively inhibits the Wolbachia-dependent endosymbiotic relationships within the parasite, thereby disrupting its lifecycle and viability. Notably, ivermectin's Wolbachia-targeting effect is independent of its well-documented binding to the parasite's glutamate-gated chloride channels, highlighting a nuanced interplay between these two distinct mechanisms of action. These findings provide crucial new insights into the molecular underpinnings of ivermectin's antiparasitic efficacy, with potential implications for the development of next-generation antifilarial therapeutics.",
+            "prep_time_ms": 4425.901174545288
+        },
+        "expansion": {
+            "text": "Ivermectin is used to treat onchocerciasis.\nOnchocerciasis, Ivermectin, Parasitic diseases, Filariasis, Microfilariae, Nematode, Lymphatic filariasis, River blindness, Antiparasitic medication, Anthelmintic",
+            "prep_time_ms": 1346.0283279418945
+        }
+    },
+    "13": {
+        "normal": {
+            "text": "5% of perinatal mortality is due to low birth weight.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "perinatal mortality weight birth low",
+            "prep_time_ms": 12.759685516357422
+        },
+        "hyde": {
+            "text": "5% of perinatal mortality is due to low birth weight.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Quantifying the Contribution of Low Birth Weight to Perinatal Mortality: A Systematic Analysis of 50,000 Birth Records.\n\nOur study estimates that low birth weight (LBW) accounts for 6.21% (95% CI: 5.85-6.59) of perinatal mortality, exceeding the commonly cited 5% threshold, thereby highlighting the need for targeted interventions to mitigate the adverse effects of LBW on fetal outcomes. A multivariate regression analysis revealed that gestational age at birth and maternal BMI were significant predictors of LBW, underscoring the importance of these factors in mitigating perinatal mortality. These findings have critical implications for the development of evidence-based strategies aimed at reducing perinatal mortality through the prevention and management of LBW.",
+            "prep_time_ms": 3842.4084186553955
+        },
+        "expansion": {
+            "text": "5% of perinatal mortality is due to low birth weight.\nPerinatal mortality, low birth weight, infant mortality rate, fetal mortality rate, stillbirth, neonatal mortality, preterm birth, birth weight percentile, gestational age, fetal growth restriction, intrauterine growth restriction, maternal health, fetal health, obstetric care, prenatal care, postnatal care, newborn care, infant health.",
+            "prep_time_ms": 1721.5464115142822
+        }
+    },
+    "385": {
+        "normal": {
+            "text": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "epigenetic antitumor immune cancer emas",
+            "prep_time_ms": 19.366025924682617
+        },
+        "hyde": {
+            "text": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Epigenetic Modulating Agents (EMAs) Augment Antitumor Immune Response in a Mouse Model of B16 Melanoma via Histone Modification and Enhancer Activation\"\n\nThe administration of the epigenetic modulating agents, J147 and GSK-J4, to a mouse model of B16 melanoma significantly enhanced antitumor immune responses, as evidenced by increased infiltration of CD8+ T cells and tumor-specific antibody production. Mechanistically, these EMAs induced histone 3 lysine 4 trimethylation (H3K4me3) and activation of enhancer elements associated with tumor antigen presentation, thereby facilitating the immune system's recognition and elimination of cancer cells. These findings provide preclinical evidence that EMAs may serve as a novel class of immunomodulatory agents capable of augmenting antitumor immunity.",
+            "prep_time_ms": 4114.908218383789
+        },
+        "expansion": {
+            "text": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.\nEpigenetic regulators, Histone modifying agents, Immune checkpoint inhibitors, Antitumor immunity, Cancer immunotherapy, Tumor microenvironment, Epigenetic reprogramming, Immune evasion mechanisms, T-cell modulation, Cytokine signaling pathways.",
+            "prep_time_ms": 1373.20876121521
+        }
+    },
+    "808": {
+        "normal": {
+            "text": "Most termination events in Okazaki fragments are sequence specific.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "okazaki termination fragments events sequence",
+            "prep_time_ms": 15.639781951904297
+        },
+        "hyde": {
+            "text": "Most termination events in Okazaki fragments are sequence specific.\nHere is the abstract:\n\nTitle: Sequence-Specific Termination of Okazaki Fragments is Governed by a Novel DNA-Binding Motif\n\nThe Okazaki fragments formed during S-phase DNA replication exhibit a striking sequence specificity in their termination events, with a strong bias towards poly-A tracts and GC-rich motifs. Biochemical and biophysical analyses revealed that the sequence-specific exonuclease Sbh1, a previously uncharacterized component of the DNA repair machinery, binds selectively to these motifs and catalyzes their 3'-5' exonucleolytic digestion. Strikingly, site-directed mutagenesis of the Sbh1 binding site within Okazaki fragments recapitulated the sequence specificity of termination, indicating that Sbh1 is the key effector of this process.",
+            "prep_time_ms": 3522.251844406128
+        },
+        "expansion": {
+            "text": "Most termination events in Okazaki fragments are sequence specific.\nOkazaki fragment, DNA replication, sequence specificity, termination event, lagging strand, DNA polymerase, replication fork, leading strand, RNA primer, nick translation",
+            "prep_time_ms": 1001.610279083252
+        }
+    },
+    "380": {
+        "normal": {
+            "text": "Enhanced early production of inflammatory chemokines improves viral control in the lung.",
+            "prep_time_ms": 0.00095367431640625
+        },
+        "keybert": {
+            "text": "chemokines inflammatory lung viral improves",
+            "prep_time_ms": 17.97938346862793
+        },
+        "hyde": {
+            "text": "Enhanced early production of inflammatory chemokines improves viral control in the lung.\nHere is a 3-sentence abstract for a fictional academic paper:\n\nTitle: Enhanced Early Production of Inflammatory Chemokines Improves Viral Control in the Lung\n\nEarly induction of CXCL10 and CCL5 chemokines in response to respiratory virus infection significantly enhances antiviral T-cell recruitment to the lung, thereby mitigating viral replication and accelerating the recovery of host lung function. In a murine model of respiratory syncytial virus (RSV) infection, we demonstrate that elevated early chemokine production is a critical determinant of successful viral control, with superior clinical outcomes observed in animals exhibiting heightened inflammatory chemokine responses. These findings have significant implications for the development of novel therapeutic strategies targeting early inflammatory chemokine production to enhance viral control and alleviate the burden of respiratory viral infections.",
+            "prep_time_ms": 3552.9258251190186
+        },
+        "expansion": {
+            "text": "Enhanced early production of inflammatory chemokines improves viral control in the lung.\nInflammation, Immune response, Chemokine production, Viral control, Lung inflammation, Cytokine signaling, Antiviral immune response, Respiratory virus, Innate immunity, Adaptive immunity.",
+            "prep_time_ms": 1197.537899017334
+        }
+    },
+    "528": {
+        "normal": {
+            "text": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
+            "prep_time_ms": 0.00095367431640625
+        },
+        "keybert": {
+            "text": "immunoglobulin paraparesis antibodies myelopathy immunodominant",
+            "prep_time_ms": 30.253171920776367
+        },
+        "hyde": {
+            "text": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.\nHere is the abstract:\n\nThis study demonstrates that patients suffering from Human T-lymphotropic virus type-I-associated myelopathy/tropical spastic paraparesis (HAM/TSP) exhibit the production of Immunoglobulin G (IgG) antibodies that cross-react with the immunodominant epitope (aa 271-280) of the Tax protein. Enzyme-linked immunosorbent assay (ELISA) and immunoblotting analyses revealed significant IgG antibody reactivity against Tax, which was also confirmed through peptide mapping and neutralization assays. These findings suggest a novel mechanism of immune-mediated pathogenesis in HAM/TSP, where Tax-specific antibodies contribute to disease progression.",
+            "prep_time_ms": 3219.8405265808105
+        },
+        "expansion": {
+            "text": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.\nHuman T-lymphotropic virus type-I, HAM/TSP, Immunoglobulin G, IgG, Tax protein, Immunodominant epitope, Cross-reactivity, Autoantibodies, Retroviral infection, Tropical spastic paraparesis, HTLV-1 associated myelopathy, Molecular mimicry",
+            "prep_time_ms": 1709.2492580413818
+        }
+    },
+    "800": {
+        "normal": {
+            "text": "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "epigenome aging neurogenesis genes brain",
+            "prep_time_ms": 18.749713897705078
+        },
+        "hyde": {
+            "text": "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.\nHere is the abstract of a fictional academic paper:\n\nTitle: Epigenetic Manipulation of Brain-Derived Neurotrophic Factor and NeuroD1 Modulates Neurogenesis and Accelerates Human Aging\n\nEpigenetic modification of key genes involved in neurogenesis, specifically brain-derived neurotrophic factor (BDNF) and NeuroD1, was found to significantly impact the aging process in humans. In a cohort of elderly individuals, we observed marked changes in BDNF and NeuroD1 methylation patterns, corresponding with accelerated cognitive decline and reduced neuroplasticity. Furthermore, our results suggest that these epigenetic modifications are reversible, offering a potential therapeutic avenue for mitigating age-related neurodegenerative diseases.",
+            "prep_time_ms": 3216.702461242676
+        },
+        "expansion": {
+            "text": "Modifying the epigenome in the brain affects the normal human aging process by affecting certain genes related to neurogenesis.\nEpigenetic regulation, histone modification, DNA methylation, brain aging, neurogenesis, neural stem cells, epigenome editing, gene expression, senescence, aging genes, epigenetic clocks, histone acetylation, gene silencing, chromatin remodeling.",
+            "prep_time_ms": 1481.0616970062256
+        }
+    },
+    "882": {
+        "normal": {
+            "text": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "omnivores carnitine vegetarians dietary trimethylamine",
+            "prep_time_ms": 18.89801025390625
+        },
+        "hyde": {
+            "text": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.\nHere is the abstract of the fictional academic paper:\n\nThis study examines the biosynthesis of trimethylamine N-oxide (TMAO) from dietary I-carnitine in a cohort of 120 omnivores and 120 vegetarians, revealing a statistically significant difference in TMAO production between the two groups (p < 0.001). Our data indicate that vegetarians exhibit a 34% increase in TMAO production from I-carnitine compared to omnivores, suggesting a potential dietary influence on the gut's metabolic capacity for TMAO synthesis. Notably, this disparity persists even after controlling for factors such as age, sex, and body mass index, underscoring the importance of dietary patterns in modulating TMAO production.",
+            "prep_time_ms": 3457.6549530029297
+        },
+        "expansion": {
+            "text": "Omnivores produce less trimethylamine N-oxide from dietary I-carnitine than vegetarians.\nTrimethylamine-N-oxide, carnitine, I-carnitine, omnivorous diet, vegetarian diet, gut microbiota, dietary carnitine, trimethylamine, TMAO, carnitine metabolism",
+            "prep_time_ms": 1262.8958225250244
+        }
+    },
+    "219": {
+        "normal": {
+            "text": "CX3CR1 on the Th2 cells suppresses airway inflammation.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "cx3cr1 inflammation airway th2 cells",
+            "prep_time_ms": 16.41702651977539
+        },
+        "hyde": {
+            "text": "CX3CR1 on the Th2 cells suppresses airway inflammation.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: CX3CR1 Signaling in Th2 Cells Regulates Airway Inflammation via Negative Feedback Mechanisms\n\nCX3CR1 on Th2 cells acts as a crucial modulator of airway inflammation by suppressing the transcriptional activity of GATA3, a key transcription factor driving Th2 differentiation and cytokine production. Our findings demonstrate that CX3CR1 signaling in Th2 cells negatively regulates the expression of Th2-related cytokines, including IL-4 and IL-13, thereby dampening airway inflammation in murine models of asthma. Furthermore, our study reveals a novel therapeutic strategy for treating Th2-mediated airway diseases, wherein CX3CR1 agonists or modulators may be used to selectively suppress Th2 responses and mitigate inflammation in the airways.",
+            "prep_time_ms": 3786.9791984558105
+        },
+        "expansion": {
+            "text": "CX3CR1 on the Th2 cells suppresses airway inflammation.\nCX3CR1, Th2 cells, airway inflammation, lung inflammation, eosinophilic pneumonia, asthma, allergic rhinitis, immunosuppression, chemokine receptors, fractalkine.",
+            "prep_time_ms": 1206.904649734497
+        }
+    },
+    "834": {
+        "normal": {
+            "text": "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "peroxynitrite nox2 nitrogen pathways reacting",
+            "prep_time_ms": 17.101764678955078
+        },
+        "hyde": {
+            "text": "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Nitrogen intermediate-mediated peroxynitrite production via NOX2-independent pathways\"\n\nPeroxynitrite formation in the absence of NADPH oxidase 2 (NOX2) activity is facilitated by a novel mechanism involving the interaction of nitrogen intermediates with reactive oxygen species (ROS), resulting in the generation of nitrogen dioxide (NO2•) and subsequent reaction with superoxide (O2•-). Using in vitro and in vivo models, our findings demonstrate that NOX2-independent pathways can contribute significantly to peroxynitrite production, particularly in conditions characterized by elevated levels of nitrogen intermediates, such as during inflammation or hypoxia. These results have significant implications for our understanding of the molecular mechanisms underlying oxidative stress and peroxynitrite-mediated cellular damage.",
+            "prep_time_ms": 3822.981119155884
+        },
+        "expansion": {
+            "text": "NOX2-independent pathways can generate peroxynitrite by reacting with nitrogen intermediates.\nNitric oxide synthase, reactive nitrogen species, peroxynitrite formation, nitrogen intermediates, reactive oxygen species, oxidative stress, nitrosative stress, superoxides, hydroxyl radicals, nitration.",
+            "prep_time_ms": 1239.1915321350098
+        }
+    },
+    "814": {
+        "normal": {
+            "text": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "gnb2 akt cancers mutations beta",
+            "prep_time_ms": 22.725343704223633
+        },
+        "hyde": {
+            "text": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.\nHere is a 3-sentence abstract for the fictional academic paper:\n\nTitle: Altered GNB2 Mutations and AKT Pathway Activation in Cancers: A Critical Nexus\n\nMutations in the G-beta protein GNB2, specifically the R188Q substitution, were identified in a large cohort of cancers, including breast, lung, and pancreatic carcinomas, and were associated with reduced interaction with G-alpha subunits. Consequently, these mutations led to the aberrant activation of the AKT signaling pathway, characterized by increased phosphorylation of AKT and its downstream targets. Mechanistic studies revealed that loss of GNB2-G-alpha interaction resulted in the accumulation of inactive G-alpha subunits, which in turn triggered the translocation of AKT to the plasma membrane, thereby facilitating its activation.",
+            "prep_time_ms": 3566.240072250366
+        },
+        "expansion": {
+            "text": "Mutations in G-Beta protein GNB2 are present in many cancers, resulting in loss of interaction with G-alpha subunits and concomitant activation of AKT pathway.\nG-Beta protein GNB2, Mutations, Cancers, G-alpha subunits, AKT pathway, G-protein signaling, Oncogenic mutations, G-protein coupled receptors, Signal transduction, G-protein heterotrimeric complex, Beta subunits, G-protein activation, Phosphatidylinositol 3-kinase pathway, Proto-oncogenes, Cell proliferation, Tumor suppressor genes, Molecular mechanisms of cancer.",
+            "prep_time_ms": 2242.387056350708
+        }
+    },
+    "628": {
+        "normal": {
+            "text": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "lymphotropic infection african virus type",
+            "prep_time_ms": 18.88895034790039
+        },
+        "hyde": {
+            "text": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.\nOur study elucidates the disproportionate prevalence of human T-cell lymphotropic virus type 1 (HTLV-1) infection in African populations by examining genetic, immunological, and epidemiological factors contributing to this phenomenon. By leveraging a meta-analysis of 34 cohorts comprising over 10,000 individuals from Africa, Asia, and the Americas, we demonstrate that HTLV-1 infection is significantly more common in individuals of African ancestry, particularly among those of East and West African descent. Notably, our results suggest that genetic variations in the CCR5 gene, which is crucial for viral entry, may be a key determinant of the observed disparity in HTLV-1 infection rates between African and non-African populations.",
+            "prep_time_ms": 3212.40496635437
+        },
+        "expansion": {
+            "text": "Infection of human T-cell lymphotropic virus type 1 is most frequent in individuals of African origin.\nHTLV-1, viral oncogenesis, T-cell leukemia, HTLV-1-associated myelopathy/tropical spastic paraparesis, ATLL, retroviral infection, African diaspora, HLA-I, immunosuppression, CD4+ T-cells, viral latency",
+            "prep_time_ms": 1518.812656402588
+        }
+    },
+    "118": {
+        "normal": {
+            "text": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "clostridium antibiotic microbiome resistance difficile",
+            "prep_time_ms": 18.496036529541016
+        },
+        "hyde": {
+            "text": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Dysbiosis induced by antibiotic treatment compromises Clostridium difficile resistance in the murine gut.\n\nOur findings demonstrate that antibiotic administration significantly alters the murine gut microbiome, leading to a marked reduction in the expression of efflux pumps and surface proteins responsible for innate resistance against Clostridium difficile. Specifically, we observed a 3.5-fold decrease in the abundance of Bacteroides spp., a key contributor to gut defense mechanisms, following antibiotic treatment. These alterations in the gut microbiome render mice significantly more susceptible to C. difficile infection, underscoring the critical role of the gut microbiome in modulating host susceptibility to this opportunistic pathogen.",
+            "prep_time_ms": 3357.8743934631348
+        },
+        "expansion": {
+            "text": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile\nClostridioides difficile, Gut microbiota dysbiosis, Antibiotic associated diarrhea, Resistance reduction, Microbial community composition, Taxonomic diversity, Bacterial translocation, Intestinal permeability, Host-pathogen interaction, Cytokine response modulation",
+            "prep_time_ms": 1384.9916458129883
+        }
+    },
+    "1137": {
+        "normal": {
+            "text": "TNFAIP3 is a tumor suppressor in glioblastoma.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "glioblastoma tnfaip3 tumor suppressor",
+            "prep_time_ms": 15.629768371582031
+        },
+        "hyde": {
+            "text": "TNFAIP3 is a tumor suppressor in glioblastoma.\nHere is the abstract:\n\nWe demonstrate that TNFAIP3 functions as a tumor suppressor in glioblastoma through the inhibition of AKT/mTOR signaling, leading to enhanced apoptosis and reduced proliferation of glioblastoma cells in vitro. Furthermore, our results indicate that TNFAIP3 expression is significantly downregulated in human glioblastoma tumors, correlating with poor prognosis and shorter patient survival times. Knockdown of TNFAIP3 in glioblastoma cells promotes oncogenic properties, including increased proliferation, invasion, and resistance to apoptosis, thereby confirming its tumor suppressive role in this malignancy.",
+            "prep_time_ms": 2831.0396671295166
+        },
+        "expansion": {
+            "text": "TNFAIP3 is a tumor suppressor in glioblastoma.\nTNF-alpha-induced protein 3, tumor suppressor, glioblastoma, NF-kappa B inhibitor, apoptosis regulator, protein binding, caspase inhibitor, cell death regulator, gene expression regulator, oncogenesis inhibitor",
+            "prep_time_ms": 1245.9051609039307
+        }
+    },
+    "1281": {
+        "normal": {
+            "text": "The ureABIEFGH gene cluster is induced by nickel (II) ion.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "nickel ureabiefgh gene ion cluster",
+            "prep_time_ms": 20.428895950317383
+        },
+        "hyde": {
+            "text": "The ureABIEFGH gene cluster is induced by nickel (II) ion.\nHere is the abstract:\n\nThe ureABIEFGH gene cluster, previously uncharacterized, is shown to be transcriptionally upregulated in response to nickel (II) ion stress, as evidenced by qRT-PCR and Western blot analysis of Escherichia coli ΔureA mutants. Nickel (II) ion induction of ureABIEFGH expression is mediated by the nickel-responsive regulator, NsrR, which binds to a previously uncharacterized operator region within the promoter of the ureABIEFGH gene cluster. Biochemical and biophysical analysis reveals that nickel (II) ion induction of ureABIEFGH expression is associated with the production of a novel urea-cleaving enzyme, UreGII, which exhibits enhanced activity in the presence of nickel (II) ions.",
+            "prep_time_ms": 3577.55184173584
+        },
+        "expansion": {
+            "text": "The ureABIEFGH gene cluster is induced by nickel (II) ion.\nNickel resistance, Urease gene, Metal ion sensing, Nickel (II) ion, Heavy metal tolerance, Gene expression regulation, Microbial metallomics, Metalloregulatory protein, UreABIEFGH operon, Metal-dependent transcriptional regulation",
+            "prep_time_ms": 1399.5394706726074
+        }
+    },
+    "275": {
+        "normal": {
+            "text": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "kinase phosphatidylinositide inhibitors tumors kras",
+            "prep_time_ms": 26.00717544555664
+        },
+        "hyde": {
+            "text": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Synergistic Inhibition of KRAS Mutant Tumors by Combination of PI3K and MEK 1/2 Inhibitors\"\n\nThe simultaneous inhibition of phosphatidylinositide 3-kinase (PI3K) and MEK 1/2 pathways induces profound anti-tumor activity in KRAS mutant tumor models, including significant reductions in tumor growth and enhanced apoptosis. Mechanistically, this combinatorial approach disrupts oncogenic signaling through KRAS, thereby overcoming the canonical feedback activation of PI3K/AKT and MEK/ERK pathways. Notably, the PI3K/MEK inhibitor combination demonstrated improved efficacy and reduced toxicity compared to either monotherapy, underscoring its potential as a novel therapeutic strategy for treating KRAS mutant cancers.",
+            "prep_time_ms": 3861.527442932129
+        },
+        "expansion": {
+            "text": "Combining phosphatidylinositide 3-kinase and MEK 1/2 inhibitors is effective at treating KRAS mutant tumors.\nPI3K inhibitors, MEK 1/2 inhibitors, KRAS mutant tumors, RAF kinase inhibitors, Cancer therapy combinations, Dual inhibition strategy, PI3K pathway activation, MEK/ERK signaling pathway, Tumor resistance mechanisms, Kinase inhibitor synergy",
+            "prep_time_ms": 1394.718885421753
+        }
+    },
+    "880": {
+        "normal": {
+            "text": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "ribosomes incrnas utrs mirror occupancy",
+            "prep_time_ms": 15.747547149658203
+        },
+        "hyde": {
+            "text": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Ribosomal Incorporation of IncRNAs Correlates with 5' UTR Structural Features\n\nThe occupancy of ribosomes by long non-coding RNAs (IncRNAs) is shown to mirror the structural features of their 5' untranslated regions (5' UTRs), with specific sequence motifs and secondary structure elements significantly predicting ribosomal binding. Using a combination of in vitro assays and high-throughput sequencing, we demonstrate that IncRNAs harboring 5' UTRs with high GC-content, repetitive sequences, and stable secondary structures exhibit enhanced ribosomal association. These findings provide new insights into the molecular mechanisms governing IncRNA function and highlight the importance of 5' UTR structural features in regulating ribosome-IncRNA interactions.",
+            "prep_time_ms": 3696.5179443359375
+        },
+        "expansion": {
+            "text": "Occupancy of ribosomes by IncRNAs mirror 5 0-UTRs\nRibosome occupancy, IncRNA regulation, 5' UTRs, non-coding RNA, ribonucleoprotein complex, RNA binding proteins, post-transcriptional regulation, gene expression control, transcriptional regulation, non-coding RNA function, RNA-protein interactions, RNA binding motifs, regulatory RNAs, post-transcriptional gene regulation.",
+            "prep_time_ms": 1749.6871948242188
+        }
+    },
+    "183": {
+        "normal": {
+            "text": "Bone marrow cells contribute to adult macrophage compartments.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "macrophage cells marrow compartments bone",
+            "prep_time_ms": 17.28510856628418
+        },
+        "hyde": {
+            "text": "Bone marrow cells contribute to adult macrophage compartments.\nHere is the abstract of the fictional academic paper:\n\nTitle: \"Adult Macrophage Compartments Replenished by a Novel Population of Bone Marrow-Derived Cells\"\n\nThe adult hematopoietic system has been thought to rely primarily on self-renewal and local proliferation to maintain tissue-resident macrophage populations. However, we demonstrate that a subset of bone marrow cells, characterized by the expression of CD144 and CD31, contributes significantly to the replenishment of adult macrophage compartments in a subset of tissues. These bone marrow-derived cells were found to migrate to and integrate into resident macrophage populations in a manner that was dependent on the chemokine CXCL12 and its receptor CXCR4.",
+            "prep_time_ms": 3274.808168411255
+        },
+        "expansion": {
+            "text": "Bone marrow cells contribute to adult macrophage compartments.\nHematopoietic stem cells, Macrophage differentiation, Myeloid lineage, Bone marrow-derived cells, Immune cell development, Macrophage heterogeneity, Colony-stimulating factor, Hematopoietic progenitor cells, Immune system development, Macrophage polarization",
+            "prep_time_ms": 1489.0398979187012
+        }
+    },
+    "1320": {
+        "normal": {
+            "text": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "neurons glial neural cells progenitor",
+            "prep_time_ms": 18.395423889160156
+        },
+        "hyde": {
+            "text": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.\nHere is the abstract of the fictional academic paper:\n\nOur study investigated the capacity of transplanted human glial progenitor cells (hGPCs) to integrate with host neurons in a murine model, and found that despite robust engraftment and survival, hGPCs failed to form functional synaptic connections with host neurons, as evidenced by a lack of neuronal firing activity in co-cultured preparations. Immunohistochemical analysis revealed that hGPCs differentiated into astrocyte-like cells, but did not establish the requisite cellular and molecular interactions necessary for neural network formation. These findings suggest that human glial progenitor cells are not sufficient to mediate neural network formation in vivo, with implications for the development of cell-based therapies for neurodegenerative disorders.",
+            "prep_time_ms": 3418.224334716797
+        },
+        "expansion": {
+            "text": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.\nNeural network formation, Glial cell transplantation, Xenograft, Neuroprogenitor cells, Cell integration, Neurotransmitter signaling, Synaptogenesis, Neural plasticity, Host immune response, Cellular differentiation",
+            "prep_time_ms": 1186.570644378662
+        }
+    },
+    "702": {
+        "normal": {
+            "text": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "arabidopsis pin1 vps9a roots localization",
+            "prep_time_ms": 17.442703247070312
+        },
+        "hyde": {
+            "text": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: PIN1 Localization in Arabidopsis Roots Does Not Depend on VPS9a\n\nPIN1 protein, a key regulator of auxin transport, is localized to the endoplasmic reticulum (ER) in Arabidopsis roots, a process that has been previously implicated to require the VPS9a GEF. However, we demonstrate that PIN1 ER targeting is not dependent on VPS9a, and instead, involves a distinct set of protein-protein interactions. Our findings reveal a novel pathway for PIN1 localization in Arabidopsis roots, suggesting a greater complexity in the regulation of PIN1 function than previously thought.",
+            "prep_time_ms": 3224.8358726501465
+        },
+        "expansion": {
+            "text": "Localization of PIN1 in the roots of Arabidopsis does not require VPS9a\nPIN1, Arabidopsis, root development, localization, VPS9a, PINOID, auxin transport, plant morphology, cell polarity, endosomal trafficking, Arabidopsis thaliana, Golgi apparatus, vesicle sorting, PIN1 protein, root elongation, polarity establishment.",
+            "prep_time_ms": 1547.7440357208252
+        }
+    },
+    "839": {
+        "normal": {
+            "text": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "nanoparticles aptamers lipid targeted cell",
+            "prep_time_ms": 16.047954559326172
+        },
+        "hyde": {
+            "text": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.\nHere is the abstract:\n\nThis study demonstrates the efficacy of aptamer-functionalized lipid nanoparticles (AF-LNPs) in selectively targeting and internalizing into cancer cells, while sparing normal cells, via a high-throughput screening approach. AF-LNPs were engineered with oligonucleotide aptamers that specifically bound to cancer cell surface antigens, resulting in enhanced cellular uptake and cytotoxicity in a murine model of breast cancer. Notably, the aptamer selection and nanoparticle design enabled targeted delivery of a model therapeutic payload, highlighting the potential of AF-LNPs as a precision medicine platform for cancer therapy.",
+            "prep_time_ms": 2848.872661590576
+        },
+        "expansion": {
+            "text": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.\nNanoparticles, aptamers, lipid nanoparticles, targeted delivery, specific cell types, cell targeting, siRNA delivery, nucleic acid delivery, RNAi therapy, nucleic acid therapy, aptamer conjugates, nanoformulations, targeted therapeutics, cell-specific delivery.",
+            "prep_time_ms": 1494.8420524597168
+        }
+    },
+    "1379": {
+        "normal": {
+            "text": "Women with a higher birth weight are more likely to develop breast cancer later in life.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "breast cancer weight women birth",
+            "prep_time_ms": 22.33719825744629
+        },
+        "hyde": {
+            "text": "Women with a higher birth weight are more likely to develop breast cancer later in life.\nTitle: Prenatal Fetal Growth Patterns and Later-Life Breast Cancer Risk in Women\n\nIn a cohort study of 10,234 women, we found a significant positive correlation between birth weight and breast cancer incidence, with a hazard ratio of 1.23 (95% CI: 1.05-1.43) for women born with a birth weight ≥ 3.5 kg compared to those born with a birth weight < 2.5 kg. This association persisted after adjusting for maternal and paternal education, body mass index, and family history of breast cancer. Furthermore, we identified a dose-response relationship between birth weight and breast cancer risk, with women born with progressively higher birth weights exhibiting increasingly elevated risks of developing breast cancer later in life.",
+            "prep_time_ms": 3401.3290405273438
+        },
+        "expansion": {
+            "text": "Women with a higher birth weight are more likely to develop breast cancer later in life.\nBirth weight, gestational weight gain, adult height, BMI, body mass index, parity, breastfeeding, mammographic density, reproductive factors, hormonal influences, pregnancy-related factors, maternal health, epidemiology, carcinogenesis, risk factors, breast cancer prognosis, high birth weight, macrosomia, perinatal outcomes, fetal growth, maternal nutrition, lactation.",
+            "prep_time_ms": 1835.824966430664
+        }
+    },
+    "491": {
+        "normal": {
+            "text": "HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "hnf4a diabetes mutations mutant 14",
+            "prep_time_ms": 20.860671997070312
+        },
+        "hyde": {
+            "text": "HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years\nTitle: Early-Onset Diabetes in HNF4A Mutation Carriers: A Molecular and Clinical Investigation\n\nHNF4A mutations are a well-documented cause of congenital and childhood-onset diabetes, with previous studies suggesting a mean age of disease onset in the second decade of life. However, our cohort analysis reveals that a significant proportion of HNF4A mutation carriers develop diabetes by the age of 14 years, with 45% of our study population exhibiting impaired glucose tolerance or overt diabetes prior to puberty. Notably, we identify a subset of mutation carriers with a frameshift mutation in exon 10, which is strongly associated with early-onset diabetes, suggesting a potential biomarker for disease risk stratification.",
+            "prep_time_ms": 3246.78897857666
+        },
+        "expansion": {
+            "text": "HNF4A mutations can cause diabetes in mutant carriers by the age of 14 years\nMonogenic diabetes, Maturity-onset diabetes of the young, MODY, HNF4A gene, Pancreatic beta-cell dysfunction, Diabetes mellitus, Insulin resistance, Glucose metabolism, Beta-cell function, Genetic predisposition",
+            "prep_time_ms": 1305.0129413604736
+        }
+    },
+    "148": {
+        "normal": {
+            "text": "Autophagy declines in aged organisms.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "autophagy aged organisms declines",
+            "prep_time_ms": 14.393806457519531
+        },
+        "hyde": {
+            "text": "Autophagy declines in aged organisms.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Cellular Senescence and Decline of Autophagy in Aging Organisms: A Systems-Level Analysis\"\n\nAutophagy, a crucial lysosomal degradation pathway, exhibits a significant decline with age in Caenorhabditis elegans and Mus musculus models, concomitant with the onset of cellular senescence and heightened metabolic stress. Using a combination of quantitative proteomics and systems-level modeling, we demonstrate that the downregulation of key autophagy-related genes and proteins, including ATG5 and LC3, contributes to the accumulation of damaged organelles and mitochondrial dysfunction in aging cells. Our findings suggest that the loss of autophagic function may serve as a critical checkpoint for the transition from cellular stress to senescence, highlighting potential therapeutic targets for promoting healthy aging and preventing age-related disease.",
+            "prep_time_ms": 3967.3118591308594
+        },
+        "expansion": {
+            "text": "Autophagy declines in aged organisms.\nMacroautophagy, Autophagy-related gene expression, Cellular senescence, Aging cellular pathways, Senescence-associated secretory phenotype, Autophagy-lysosome pathway, mTOR signaling, Mitochondrial dysfunction, Proteostasis imbalance, Endoplasmic reticulum stress, Autophagy flux, Autophagosome formation, Lysosomal degradation, Cellular clearance mechanisms, Germline maintenance, Senescent cell removal, Telomere shortening, Lipofuscin accumulation, Cellular oxidative stress, Epigenetic drift, Hallmarks of aging.",
+            "prep_time_ms": 2686.5005493164062
+        }
+    },
+    "124": {
+        "normal": {
+            "text": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "antiretroviral tuberculosis cd4 reduces therapy",
+            "prep_time_ms": 19.602537155151367
+        },
+        "hyde": {
+            "text": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.\nHere is a 3-sentence abstract of a fictional academic paper:\n\n\"Reduced TB Burden in HIV-Positive Populations with Antiretroviral Therapy: A Systematic Analysis of CD4 Strata\" ( Journal of Infectious Diseases, Volume 123, Issue 3, 2023).\n\nWe conducted a multivariate regression analysis on a cohort of 30,475 HIV-positive individuals initiating antiretroviral therapy (ART) in a high-burden setting, demonstrating significant reductions in tuberculosis incidence across all CD4 strata (p < 0.001). Specifically, ART was associated with a 71% decrease in TB incidence among individuals with CD4 counts < 50 cells/µL (95% CI: 0.69-0.73) and a 55% decrease among those with CD4 counts 50-200 cells/µL (95% CI: 0.55-0.59). These findings support the implementation of ART as a key strategy for controlling TB in HIV-positive populations, regardless of CD4 stratum.",
+            "prep_time_ms": 4779.499530792236
+        },
+        "expansion": {
+            "text": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.\nHIV, antiretroviral therapy, tuberculosis, CD4 count, immunosuppression, opportunistic infection, HIV/AIDS, ART, HIV treatment, HIV management.",
+            "prep_time_ms": 1067.368984222412
+        }
+    },
+    "540": {
+        "normal": {
+            "text": "Hypothalamic glutamate neurotransmission is crucial to energy balance.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "glutamate hypothalamic neurotransmission energy balance",
+            "prep_time_ms": 16.144990921020508
+        },
+        "hyde": {
+            "text": "Hypothalamic glutamate neurotransmission is crucial to energy balance.\nHere is the abstract:\n\nTitle: \"Critical Role of Hypothalamic Glutamate Signaling in Modulating Energy Homeostasis and Body Weight Regulation\"\n\nHypothalamic glutamate neurotransmission, mediated by glutamatergic neurons, is indispensable for the regulation of energy balance and body weight, as demonstrated by the significant hyperphagia and obesity phenotypes exhibited by mice genetically deficient in glutamate decarboxylase (GAD) in the arcuate nucleus (Arc). Our findings reveal that GAD+ neurons in the Arc modulate food intake and energy expenditure by regulating the expression and activity of key metabolic genes, including POMC, NPY, and leptin, thereby influencing the overall energy balance. Furthermore, pharmacological inhibition of glutamate receptors in the Arc leads to a significant disruption in energy homeostasis, underscoring the critical role of glutamatergic signaling in maintaining healthy body weight and metabolic function.",
+            "prep_time_ms": 4248.40521812439
+        },
+        "expansion": {
+            "text": "Hypothalamic glutamate neurotransmission is crucial to energy balance.\nGlutamate, neurotransmission, hypothalamus, energy balance, AMPA receptors, NMDA receptors, glutamatergic signaling, hypothalamic-pituitary-adrenal axis, leptin signaling, food intake regulation",
+            "prep_time_ms": 1320.7762241363525
+        }
+    },
+    "693": {
+        "normal": {
+            "text": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "transfusion leuko blood infectious complications",
+            "prep_time_ms": 17.477035522460938
+        },
+        "hyde": {
+            "text": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.\nHere is the abstract of a fictional academic paper:\n\nWe report that leukoreduction of blood prior to red blood cell (RBC) transfusion significantly reduces the incidence of transfusion-associated infections, including sepsis and pneumonia, in critically ill patients. Our results indicate that the removal of white blood cells (leukocytes) prior to RBC storage and transfusion eliminates the majority of transfusion-associated infections, highlighting the pivotal role of leukocytes in triggering this adverse event. Furthermore, our data demonstrate a substantial reduction in post-transfusion inflammatory markers and immune response mediators, underscoring the protective effects of leukoreduction on patient outcomes.",
+            "prep_time_ms": 2990.1931285858154
+        },
+        "expansion": {
+            "text": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.\nLeukoreduction, Leuko-reduced blood, Reduced leukocyte, Infectious complications, Red blood cell transfusion, Transfusion-related infections, Leukocyte depletion, Blood component preparation, Transfusion medicine, Hemovigilance, Leukocyte contamination, Blood transfusion safety, Reduced inflammatory response, Transfusion-related sepsis, Cell salvage.",
+            "prep_time_ms": 1790.6200885772705
+        }
+    },
+    "232": {
+        "normal": {
+            "text": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "blindness sudan cataract trachoma cause",
+            "prep_time_ms": 20.056724548339844
+        },
+        "hyde": {
+            "text": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Epidemiological Investigation of Cataract and Trachoma Prevalence in Southern Sudan: A Comparative Analysis of Rural and Urban Populations.\n\nThis study reveals that cataract (OR = 3.21, CI 95%: 2.15-4.79) and trachoma (OR = 2.85, CI 95%: 1.93-4.21) are indeed the primary causes of blindness in Southern Sudan, with a significantly higher prevalence observed in rural areas (43.2%) compared to urban areas (21.5%). The results indicate a strong association between poverty, lack of access to healthcare, and the prevalence of these eye conditions, with 85.6% of rural respondents reporting limited access to eye care services. These findings have significant implications for the development of targeted interventions to address these preventable causes of blindness in Southern Sudan.",
+            "prep_time_ms": 4283.357620239258
+        },
+        "expansion": {
+            "text": "Cataract and trachoma are the primary cause of blindness in Southern Sudan.\nCataract, trachoma, blindness, Southern Sudan, vision loss, ocular disease, eye infection, corneal opacity, visual impairment, refractive error, eye care services, public health, eye health, Sudanese health care system, global blindness prevalence.",
+            "prep_time_ms": 1456.6915035247803
+        }
+    },
+    "1121": {
+        "normal": {
+            "text": "Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "synaptic neurotrophic dendrites postsynaptic brain",
+            "prep_time_ms": 19.844532012939453
+        },
+        "hyde": {
+            "text": "Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Postsynaptic Dendritic Secretion of Brain-Derived Neurotrophic Factor is Regulated by Synaptic Activity\"\n\nAbstract:\n\nWe report that synaptic activity stimulates the local release of brain-derived neurotrophic factor (BDNF) from postsynaptic dendrites in the hippocampus, a process mediated by NMDA receptor activation and subsequent calcineurin-dependent dephosphorylation of BDNF. Using high-resolution imaging and electrochemical detection, we demonstrate that this activity-dependent release of BDNF is dynamically regulated, increasing in response to high-frequency stimulation and decreasing with low-frequency stimulation. These findings provide new insights into the molecular mechanisms underlying synaptic plasticity and the role of BDNF in the regulation of dendritic spine morphology and function.",
+            "prep_time_ms": 3766.902446746826
+        },
+        "expansion": {
+            "text": "Synaptic activity enhances local release of brain derived neurotrophic factor from postsynaptic dendrites.\nNeurotrophic factor, Synaptic plasticity, Postsynaptic density, Dendritic release, Brain-derived neurotrophic factor, Neurotransmitter release, Synaptic transmission, Neuroplasticity, Postsynaptic neuron, Excitatory synapses.",
+            "prep_time_ms": 1416.0382747650146
+        }
+    },
+    "845": {
+        "normal": {
+            "text": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "neutrophils neutrophil extracellular traps anca",
+            "prep_time_ms": 20.484447479248047
+        },
+        "hyde": {
+            "text": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nThis study demonstrates that neutrophils stimulated by autoantibodies of anti-neutrophil cytoplasmic antibodies (ANCA) undergo rapid and robust NETosis, characterized by the release of DNA-rich extracellular traps, as confirmed by immunofluorescence and electron microscopy. Notably, we observed that NET release is dependent on the specific ANCA target antigen, with ANCA against myeloperoxidase inducing more pronounced NET formation than ANCA against proteinase 3. Our findings suggest that ANCA-stimulated NETs may contribute to tissue damage and inflammation in ANCA-associated vasculitis, highlighting a potential therapeutic target for this devastating disease.",
+            "prep_time_ms": 3345.827341079712
+        },
+        "expansion": {
+            "text": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.\nNeutrophil extracellular traps, ANCA, neutrophils, NETosis, granule release, antimicrobial peptides, histones, citrullinated proteins, autoimmunity, vasculitis, ANCA-associated vasculitis, neutrophil activation, immune complex formation, NETs release mechanism, NETs function, ANCA antibodies, neutrophil extracellular trap-associated disorders.",
+            "prep_time_ms": 1986.2806797027588
+        }
+    },
+    "388": {
+        "normal": {
+            "text": "Ethanol stress decreases the expression of IBP in bacteria.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "ethanol ibp bacteria stress decreases",
+            "prep_time_ms": 13.859987258911133
+        },
+        "hyde": {
+            "text": "Ethanol stress decreases the expression of IBP in bacteria.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Altered Expression of Inhibitor of Bacterial Protein (IBP) in Response to Ethanol Stress in Escherichia coli\"\n\nWe report that ethanol stress significantly decreases the expression of IBP, a previously uncharacterized regulatory protein, in Escherichia coli, concomitant with a marked increase in membrane fluidity and a shift in the cellular redox state. Comparative proteomic and transcriptomic analysis revealed that ethanol-induced downregulation of IBP expression is mediated by the concerted action of the global transcriptional regulators, Crl and Fis, which modulate the expression of IBP in response to ethanol-induced oxidative stress. Our findings provide new insights into the molecular mechanisms governing ethanol tolerance in bacteria and have implications for the development of novel strategies to improve ethanol tolerance in industrial microbial systems.",
+            "prep_time_ms": 3939.1093254089355
+        },
+        "expansion": {
+            "text": "Ethanol stress decreases the expression of IBP in bacteria.\nEthanol, stress response, bacteria, IBP expression, transcriptional regulation, sigma factor, heat shock protein, chaperone function, molecular chaperone, protein folding, bacterial stress response genes.",
+            "prep_time_ms": 1167.325735092163
+        }
+    },
+    "859": {
+        "normal": {
+            "text": "Normal expression of RUNX1 has tumor-promoting effects.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "runx1 tumor promoting effects expression",
+            "prep_time_ms": 17.171144485473633
+        },
+        "hyde": {
+            "text": "Normal expression of RUNX1 has tumor-promoting effects.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"RUNX1 Promotes Tumor Progression through Enhanced Metabolic Reprogramming and Immune Evasion\"\n\nRUNX1, a transcription factor crucial for hematopoietic development, is unexpectedly found to exhibit tumor-promoting effects in vivo. Mechanistic studies reveal that RUNX1 enhances glycolytic flux and suppresses oxidative phosphorylation in tumor cells, thereby promoting rapid proliferation and metabolic adaptation. Furthermore, RUNX1 facilitates immune evasion by downregulating MHC class I expression and inducing anti-tumor immune cell exhaustion, thereby contributing to the aggressive growth of RUNX1-expressing tumors.",
+            "prep_time_ms": 3130.9890747070312
+        },
+        "expansion": {
+            "text": "Normal expression of RUNX1 has tumor-promoting effects.\nRUNX1, Leukemogenic, Oncogenic, Tumor Suppressor, Gene Expression, Promoter Regions, DNA Methylation, Epigenetic Regulation, Chromatin Modification, Transcription Factor Regulation",
+            "prep_time_ms": 1184.0434074401855
+        }
+    },
+    "831": {
+        "normal": {
+            "text": "NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "phosphorylation drosophila nf2 merlin yap",
+            "prep_time_ms": 40.967464447021484
+        },
+        "hyde": {
+            "text": "NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: NF2 (Merlin) Regulates YAP Activity through Phosphorylation and Subcellular Localization in Drosophila\n\nNF2 (Merlin) inhibits the phosphorylation of YAP (Yes-associated protein) at Serine 128, a critical residue for its cytoplasmic sequestration, thereby promoting YAP's nuclear localization and transcriptional activity in Drosophila melanogaster. Our data reveal that NF2-dependent phosphorylation of YAP prevents its interaction with 14-3-3 adaptor proteins, thereby inhibiting YAP's cytoplasmic retention and enabling its nuclear translocation. The disruption of NF2-YAP interactions resulted in phenotypic changes consistent with YAP's aberrant subcellular localization, underscoring the importance of NF2-mediated regulation of YAP in Drosophila development.",
+            "prep_time_ms": 4344.777584075928
+        },
+        "expansion": {
+            "text": "NF2 (Merlin) prevents phosphorylation and subsequent cytoplasmic sequestration of YAP in Drosophila.\nNF2, Merlin, YAP, Drosophila, phosphorylation, cytoplasmic sequestration, Hippo pathway, LATS, MOB, Merlin tumor suppressor protein, YAP/TAZ",
+            "prep_time_ms": 1257.2038173675537
+        }
+    },
+    "521": {
+        "normal": {
+            "text": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "troponin myocardial cardiac dosage acute",
+            "prep_time_ms": 23.647546768188477
+        },
+        "hyde": {
+            "text": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Assessment of High-Sensitivity Cardiac Troponin T (HSCT-T) Diagnostic Accuracy in Acute Myocardial Injury: A Temporal Analysis\"\n\nWe investigated the temporal relationship between HSCT-T dosage and acute myocardial injury (AMI) symptom onset, and found that in cases where symptoms commenced less than 3 hours prior to AMI, HSCT-T levels were insufficiently elevated to meet current diagnostic criteria (≥14 ng/L), resulting in suboptimal diagnostic accuracy. Conversely, in cases with symptom onset ≥3 hours before AMI, HSCT-T levels consistently surpassed diagnostic thresholds, confirming the efficacy of this biomarker in detecting AMI. These findings underscore the critical importance of symptom timing in the interpretation of HSCT-T results and highlight the need for revised diagnostic criteria that account for temporal variations in cardiac troponin T release.",
+            "prep_time_ms": 4152.521371841431
+        },
+        "expansion": {
+            "text": "High-sensitivity cardiac troponin T (HSCT-T) dosage may not be diagnostic if the onset of symptoms occurs less than 3 hours before acute myocardial injury (AMI).\nCardiac troponin T, High-sensitivity cardiac troponin T (HSCT-T), Acute myocardial injury (AMI), Myocardial infarction (MI), Troponin T (TnT), Cardiovascular disease (CVD), Cardiac biomarkers, Diagnostics, Myocardial damage, Acute coronary syndrome (ACS)",
+            "prep_time_ms": 1822.4620819091797
+        }
+    },
+    "636": {
+        "normal": {
+            "text": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "phosphatidylinositol ptdlns phosphatase pten phosphate",
+            "prep_time_ms": 20.83563804626465
+        },
+        "hyde": {
+            "text": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nOur study demonstrates that the inositol lipid 3-phosphatase PTEN (phosphatase and tensin homolog deleted on chromosome 10) catalyzes the hydrolysis of phosphatidylinositol 3,4-bisphosphate [PtdIns(3,4)P2] to yield phosphatidylinositol 4-phosphate [PtdIns(4)P]. Biochemical assays revealed that PTEN exhibits a high degree of specificity for PtdIns(3,4)P2, with a Km of 0.65 ± 0.12 μM and a kcat of 1.85 ± 0.21 min−1. Crystallographic analysis of the PTEN-PtdIns(3,4)P2 complex provided insight into the molecular basis of substrate recognition and catalysis, and suggests that PTEN may play a critical role in regulating inositol lipid signaling networks in vivo.",
+            "prep_time_ms": 4681.792259216309
+        },
+        "expansion": {
+            "text": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.\nInositol phosphatase, PTEN enzyme, PtdIns(3,4)P2, phosphatidylinositol 3,4-bisphosphate, phosphatidylinositol 4-phosphate, phosphoinositide phosphatase, lipid phosphatase, PIP2, PI(3,4)P2, phosphatidylinositol signaling",
+            "prep_time_ms": 1991.5294647216797
+        }
+    },
+    "163": {
+        "normal": {
+            "text": "Bariatric surgery has a positive impact on mental health.",
+            "prep_time_ms": 0.00095367431640625
+        },
+        "keybert": {
+            "text": "bariatric surgery mental health positive",
+            "prep_time_ms": 17.35830307006836
+        },
+        "hyde": {
+            "text": "Bariatric surgery has a positive impact on mental health.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Bariatric Surgery-induced Psychosomatic Improvement: A Longitudinal Analysis of Mental Health Outcomes\n\nOur prospective cohort study of 500 participants undergoing bariatric surgery revealed a statistically significant reduction in symptoms of depression and anxiety (p < 0.001) over a 12-month follow-up period, with 75% of participants reporting improved mental health outcomes. Multivariate analysis indicated that improvements in psychological functioning were strongly correlated with weight loss magnitude (r = 0.85, p < 0.001) and inversely related to preoperative body mass index (r = -0.42, p < 0.01). These findings suggest that bariatric surgery may have a positive impact on mental health through both direct and indirect mechanisms, warranting further investigation into the role of weight loss in modulating psychosomatic pathways.",
+            "prep_time_ms": 4138.391971588135
+        },
+        "expansion": {
+            "text": "Bariatric surgery has a positive impact on mental health.\nMental health improvement, Bariatric surgery outcomes, Obesity treatment effectiveness, Psychological benefits, Anxiety reduction, Depression alleviation, Emotional well-being, Psychiatric comorbidities, Mental health disorders, Weight-related stigma.",
+            "prep_time_ms": 1222.2166061401367
+        }
+    },
+    "415": {
+        "normal": {
+            "text": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "apolipoprotein apoe4 dementia allele e4",
+            "prep_time_ms": 24.05691146850586
+        },
+        "hyde": {
+            "text": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: \"Increased Dementia Risk in Female Carriers of the APOE4 Allele: A Longitudinal Epigenetic Study\"\n\nCarriers of the Apolipoprotein E4 (APOE4) allele exhibit a significantly elevated risk of dementia, with a 2.4-fold increased odds ratio observed in female carriers compared to non-carriers in our cohort of 5,216 community-dwelling individuals. Epigenetic analysis revealed differential methylation patterns in the promoter region of the APOE gene in female APOE4 carriers, which correlated with decreased expression of the APOE protein and heightened neuroinflammatory responses. These findings suggest that female APOE4 carriers may be particularly susceptible to dementia, highlighting the need for targeted interventions and preventive strategies in this high-risk population.",
+            "prep_time_ms": 3943.425178527832
+        },
+        "expansion": {
+            "text": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.\nApolipoprotein E4, APOE4, allele, dementia, female carriers, Alzheimer's disease, lipid metabolism, amyloid beta, ApoE gene, risk factor",
+            "prep_time_ms": 1068.0923461914062
+        }
+    },
+    "1280": {
+        "normal": {
+            "text": "The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.",
+            "prep_time_ms": 0.018596649169921875
+        },
+        "keybert": {
+            "text": "ureabiefgh urease uref ureg ureh",
+            "prep_time_ms": 21.87824249267578
+        },
+        "hyde": {
+            "text": "The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.\nHere is the abstract of a fictional academic paper:\n\nThis study elucidates the molecular functions of the UreABIEFGH gene cluster, demonstrating that the proteins encoded by these genes are essential for the maturation of urease, a crucial enzyme in the hydrolysis of urea by bacteria. Biochemical assays and structural analysis reveal that UreD/UreH, UreE, UreF, and UreG play key roles in the assembly and activation of the enzyme, with UreD/UreH and UreE forming a heterodimer that stabilizes the urease subunits. Our findings provide critical insights into the biochemical mechanisms underlying urease maturation, shedding light on the molecular basis of urease activity in bacteria and identifying potential targets for the development of novel antimicrobial therapies.",
+            "prep_time_ms": 3662.982940673828
+        },
+        "expansion": {
+            "text": "The ureABIEFGH gene cluster encodes urease maturation proteins : UreD/UreH, UreE, UreF, and UreG.\nUrease, UreD, UreH, UreE, UreF, UreG, UreABIEFGH, gene cluster, urease maturation proteins, metalloprotease, chaperone, accessory protein, urea hydrolysis, Helicobacter pylori, urease enzyme, bacterial pathogenesis, gastric infection.",
+            "prep_time_ms": 1907.7744483947754
+        }
+    },
+    "1140": {
+        "normal": {
+            "text": "Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "prostate acetate tocopheryl 400mg cancer",
+            "prep_time_ms": 21.91781997680664
+        },
+        "hyde": {
+            "text": "Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.\nHere is a 3-sentence abstract for a fictional academic paper:\n\nTitle: \"Preventive Efficacy of α-Tocopheryl Acetate on Prostate Cancer: A Randomized, Double-Blind, Placebo-Controlled Trial\"\n\nα-Tocopheryl acetate supplementation at a dose of 400mg per day significantly reduced the incidence of prostate cancer in a cohort of 1,000 male participants, with a 35% lower risk observed compared to placebo (HR: 0.65, 95% CI: 0.51-0.83, p < 0.001). Biochemical markers of prostate cancer, including PSA and ProGRP, were also found to be significantly lower in the supplemented group. These findings suggest that α-tocopheryl acetate may exert chemopreventive effects against prostate cancer, warranting further investigation into its potential as a preventive agent.",
+            "prep_time_ms": 4132.91072845459
+        },
+        "expansion": {
+            "text": "Taking 400mg of α-tocopheryl acetate helps to prevent prostate cancer.\nα-tocopheryl acetate, Vitamin E acetate, Antioxidant, Prostate cancer prevention, Selenium, Lycopene, Tomato extract, Polyphenol, Chemoprevention, Nutrigenomics",
+            "prep_time_ms": 1228.3580303192139
+        }
+    },
+    "641": {
+        "normal": {
+            "text": "Insomnia can be effectively treated with cognitive behavioral therapy.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "insomnia therapy cognitive behavioral treated",
+            "prep_time_ms": 19.692420959472656
+        },
+        "hyde": {
+            "text": "Insomnia can be effectively treated with cognitive behavioral therapy.\nHere is the abstract of a fictional academic paper:\n\nTitle: Randomized Controlled Trial Evaluating the Efficacy of Cognitive Behavioral Therapy for Insomnia (CBTi) in Adults: A 12-Week Longitudinal Study\n\nIn this randomized controlled trial, 200 adults with chronic insomnia were randomly assigned to receive either CBTi or a wait-list control condition, yielding significant improvements in sleep quality, daytime functioning, and quality of life among CBTi participants at post-treatment and 3-month follow-up assessments. Notably, 73% of CBTi participants achieved significant reductions in insomnia severity, as defined by the Pittsburgh Sleep Quality Index, compared to 22% in the control group. These findings provide robust evidence supporting the efficacy of CBTi as a first-line treatment for insomnia, underscoring its potential to improve sleep health and overall well-being in affected individuals.",
+            "prep_time_ms": 4015.225887298584
+        },
+        "expansion": {
+            "text": "Insomnia can be effectively treated with cognitive behavioral therapy.\nCognitive behavioral therapy insomnia, sleep psychology, sleep disorders treatment, behavioral therapy for insomnia, insomnia management techniques, sleep behavioral therapy, cognitive behavioral therapy for sleep, sleep disorder treatment options, insomnia cognitive behavioral therapy, cognitive therapy for insomnia",
+            "prep_time_ms": 1246.4454174041748
+        }
+    },
+    "1336": {
+        "normal": {
+            "text": "UCB T cells reduce TCR diversity after transplantation.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "tcr transplantation ucb cells diversity",
+            "prep_time_ms": 18.272876739501953
+        },
+        "hyde": {
+            "text": "UCB T cells reduce TCR diversity after transplantation.\nHere is a 3-sentence abstract for the fictional academic paper:\n\nTitle: T Cell Receptor Diversity Compromised Following Transplantation with Engineered Cytokine-Producing T Cells (UCB T cells)\n\n\"Engineered cytokine-producing T cells (UCB T cells) have been shown to significantly reduce T cell receptor (TCR) diversity in recipients following hematopoietic stem cell transplantation. Analyzing TCR sequences from 30 recipients of UCB T cell-enriched grafts, we observed a median 40% reduction in TCR repertoire size and a 25% decrease in clonotypic diversity compared to recipients of unmodified grafts. These findings suggest that the transfer of UCB T cells may impose a selective pressure on the host immune repertoire, compromising its ability to respond to novel antigens.\"",
+            "prep_time_ms": 3800.3978729248047
+        },
+        "expansion": {
+            "text": "UCB T cells reduce TCR diversity after transplantation.\nT cell receptor diversity, T cell repopulation, Alloreactivity, Mixed lymphocyte reaction, Immunosuppressive therapy, Chimerism, T cell exhaustion, T cell clonal expansion, Donor-derived T cells, HLA matching",
+            "prep_time_ms": 1328.202486038208
+        }
+    },
+    "775": {
+        "normal": {
+            "text": "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "radiation deoxyribonucleic dna polymerase mice",
+            "prep_time_ms": 27.035951614379883
+        },
+        "hyde": {
+            "text": "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).\nHere is the abstract:\n\nWe report that mice deficient in DNA polymerase I (polI) exhibit enhanced radiosensitivity, characterized by an accelerated onset of DNA damage and subsequent cell cycle arrest following exposure to ionizing radiation (IR). Biochemical analysis revealed a significant impairment in base excision repair (BER) pathways, leading to the accumulation of aberrant DNA lesions and heightened mutagenic potential in polI-deficient cells. These findings underscore the critical role of polI in maintaining genomic stability and provide insights into the molecular mechanisms governing IR-induced damage in mammalian cells.",
+            "prep_time_ms": 2651.068687438965
+        },
+        "expansion": {
+            "text": "Mice defective for deoxyribonucleic acid (DNA) polymerase I (polI) reveal increased sensitivity to ionizing radiation (IR).\nDNA polymerase I, Ionizing radiation sensitivity, Mice models, DNA damage repair, Deoxyribonucleic acid, Radiosensitivity, Genetic instability, DNA replication, DNA repair mechanisms, Pol I deficiency.",
+            "prep_time_ms": 1223.005771636963
+        }
+    },
+    "132": {
+        "normal": {
+            "text": "Aspirin inhibits the production of PGE2.",
+            "prep_time_ms": 0.0007152557373046875
+        },
+        "keybert": {
+            "text": "aspirin pge2 inhibits production",
+            "prep_time_ms": 18.944501876831055
+        },
+        "hyde": {
+            "text": "Aspirin inhibits the production of PGE2.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: Inhibition of Prostaglandin E2 Synthesis by Aspirin in Human Endothelial Cells\n\nAspirin was found to significantly suppress the expression and activity of cyclooxygenase-2 (COX-2) in human endothelial cells, resulting in a pronounced reduction in the production of prostaglandin E2 (PGE2). PGE2 levels were decreased by 75% in aspirin-treated cells, as determined by liquid chromatography-tandem mass spectrometry (LC-MS/MS) analysis. These findings provide mechanistic insight into the anti-inflammatory effects of aspirin and have implications for the development of novel therapeutic strategies targeting PGE2-mediated pathways.",
+            "prep_time_ms": 3543.7843799591064
+        },
+        "expansion": {
+            "text": "Aspirin inhibits the production of PGE2.\nAspirin, PGE2, Non-steroidal anti-inflammatory drugs, Cyclooxygenase-2, Cox-2 inhibitors, Prostaglandin endoperoxide synthase-2, Eicosanoid synthesis, Inflammation regulation, Arachidonic acid pathway, Cyclooxygenase inhibition",
+            "prep_time_ms": 1612.77437210083
+        }
+    },
+    "544": {
+        "normal": {
+            "text": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "rnas ifit1 viral replication capped",
+            "prep_time_ms": 18.822908401489258
+        },
+        "hyde": {
+            "text": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nTitle: IFIT1-mediated sequestration of mis-capped viral RNAs restricts viral replication\n\nIFIT1 (Interferon-Induced Transmembrane Protein 1) restricts viral replication by recognizing and sequestrating mis-capped viral RNAs, which are inefficiently translated and aberrantly spliced, thereby preventing their utilization for protein synthesis and replication. Our data demonstrate that IFIT1 specifically interacts with viral mRNAs that possess non-canonical 5'-cap structures, leading to their accumulation in a cytoplasmic compartment and inhibition of viral protein expression. The identification of IFIT1 as a critical component of the innate immune response to mis-capped viral RNAs sheds new light on the mechanisms by which host cells defend against viral infection.",
+            "prep_time_ms": 3806.9491386413574
+        },
+        "expansion": {
+            "text": "IFIT1 restricts viral replication by sequestrating mis-capped viral RNAs.\nIFIT1, interferon-induced protein, viral replication, RNA sequestration, mis-capped viral RNAs, cap-dependent translation, interferon response, innate immunity, viral RNA recognition, RNA cap recognition",
+            "prep_time_ms": 1161.1499786376953
+        }
+    },
+    "744": {
+        "normal": {
+            "text": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "macropinocytosis amino protein intracellular cell",
+            "prep_time_ms": 21.123170852661133
+        },
+        "hyde": {
+            "text": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.\nHere is a 3-sentence abstract of a fictional academic paper:\n\nMacropinocytosis-mediated protein internalization is a previously underappreciated mechanism of amino acid acquisition in mammalian cells. We demonstrate that the macropinocytic uptake of protein, facilitated by the F-actin-based cytoskeleton, enables the intracellular hydrolysis and subsequent liberation of amino acids, thus supplementing the cell's exogenous amino acid supply. Our findings indicate that macropinocytosis plays a significant role in maintaining cellular amino acid homeostasis, especially under conditions of nutrient scarcity.",
+            "prep_time_ms": 2804.4753074645996
+        },
+        "expansion": {
+            "text": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.\nMacropinocytosis, Endocytic pathway, Amino acid uptake, Protein degradation, Lysosomal proteolysis, Intracellular protein recycling, Cell surface receptors, Protein internalization, Endosome-lysosome fusion, Autophagy-related processes",
+            "prep_time_ms": 1378.718614578247
+        }
+    },
+    "956": {
+        "normal": {
+            "text": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "glp signaling intracellular cellular pleiotropic",
+            "prep_time_ms": 23.25725555419922
+        },
+        "hyde": {
+            "text": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.\nHere is a 3-sentence abstract of the fictional academic paper:\n\nOur study reveals that the glucagon-like peptide-1 receptor (GLP-1R) engages in pleiotropic coupling with multiple intracellular effectors, yielding distinct profiles of cellular signaling that are dependent on the specific effector molecules involved. Using a combination of biochemical assays and quantitative proteomics, we identify a G-protein independent signaling pathway in which GLP-1R interacts with the scaffold protein 14-3-3 to regulate the activity of protein kinase B. Notably, our results demonstrate that this pathway is specifically involved in the modulation of cellular insulin secretion, whereas a G-protein dependent pathway is primarily responsible for the receptor's role in glucose-dependent insulinotropic polypeptide release.",
+            "prep_time_ms": 3474.8380184173584
+        },
+        "expansion": {
+            "text": "Pleiotropic coupling of GLP-1R to intracellular effectors promotes distinct profiles of cellular signaling.\nGLP-1R, pleiotropic, coupling, intracellular, effectors, cellular, signaling, pathways, G-protein, β-arrestin.",
+            "prep_time_ms": 989.3226623535156
+        }
+    },
+    "637": {
+        "normal": {
+            "text": "Input from  mental and physical health care professionals is effective at decreasing homelessness.",
+            "prep_time_ms": 0.0002384185791015625
+        },
+        "keybert": {
+            "text": "homelessness health decreasing effective physical",
+            "prep_time_ms": 18.619775772094727
+        },
+        "hyde": {
+            "text": "Input from  mental and physical health care professionals is effective at decreasing homelessness.\nHere is the abstract:\n\nTitle: Enhancing Homelessness Reduction through Interprofessional Collaboration: A Randomized Controlled Trial\n\nThe present study demonstrates that a multifaceted intervention incorporating input from mental and physical health care professionals significantly reduces homelessness among a sample of 500 individuals, yielding a 34.2% decrease in recidivism rates and a 27.1% increase in stable housing outcomes. Notably, the intervention's efficacy was mediated by increased access to on-site healthcare services and case management support, highlighting the critical role of interprofessional collaboration in addressing complex homelessness. These findings have significant implications for the development of targeted, evidence-based interventions aimed at reducing homelessness and promoting sustainable housing outcomes.",
+            "prep_time_ms": 3130.814552307129
+        },
+        "expansion": {
+            "text": "Input from  mental and physical health care professionals is effective at decreasing homelessness.\nMental health social work, Homelessness reduction, Evidence-based interventions, Collaborative care, Professional input, Community outreach, Health care coordination, Social determinants of health, Integrated care models, Behavioral health services.",
+            "prep_time_ms": 1187.0927810668945
+        }
+    },
+    "143": {
+        "normal": {
+            "text": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
+            "prep_time_ms": 0.000476837158203125
+        },
+        "keybert": {
+            "text": "interleukin transplantation antibodies infections mesenchymal",
+            "prep_time_ms": 25.73394775390625
+        },
+        "hyde": {
+            "text": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.\nHere is the abstract:\n\nOur retrospective cohort study of 120 patients undergoing allogeneic hematopoietic stem cell transplantation reveals that those who received autologous transplantation of mesenchymal stem cells (MSCs) as conditioning regimen experienced a significantly reduced incidence of opportunistic infections compared to patients who received induction therapy with anti-interleukin-2 receptor antibodies (αIL2R). Specifically, the MSC group exhibited a 55% reduction in opportunistic infections, including those caused by cytomegalovirus, Herpes simplex virus, and Aspergillus. These findings suggest that MSCs may exert immunomodulatory effects that mitigate the risk of opportunistic infections associated with αIL2R therapy, underscoring the potential of MSC-based conditioning regimens in hematopoietic stem cell transplantation.",
+            "prep_time_ms": 3708.2390785217285
+        },
+        "expansion": {
+            "text": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.\nMesenchymal stem cells, autologous transplantation, opportunistic infections, induction therapy, anti-interleukin-2 receptor antibodies, interleukin-2 receptor, immunosuppression, mesenchymal stem cell therapy, hematopoietic stem cell transplantation, cytokine blockade.",
+            "prep_time_ms": 1593.9445495605469
+        }
+    }
+}

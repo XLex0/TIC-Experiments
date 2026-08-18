@@ -1,0 +1,9 @@
+1.  pip install beir keybert ollama sentence-transformers (if is necesary install more libraries: numpy, matplot, seaborn, etc. )
+
+1.  Win(powerShell): irm https://ollama.com/install.ps1 | iex
+    Linux: curl -fsSL https://ollama.com/install.sh | sh
+    macOS: curl -fsSL https://ollama.com/install.sh | sh
+
+3.  ollama pull (qwen2.5:1.5b or another model)
+4. exec benchmark_framework.py
+

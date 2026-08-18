@@ -1,0 +1,13 @@
+Procesamiento,Motor_Recuperacion,Recall_Top5_Pct,Latencia_Prep_ms,Latencia_Busqueda_ms,Latencia_Total_ms
+normal,BM25,68.57,0.0,10.59,10.59
+normal,Dense,18.57,0.0,22.75,22.75
+normal,Hybrid,34.29,0.0,34.45,34.45
+keybert,BM25,67.14,24.3,4.49,28.79
+keybert,Dense,7.14,24.3,18.01,42.31
+keybert,Hybrid,18.57,24.3,23.46,47.77
+hyde,BM25,71.43,1959.2,78.9,2038.1
+hyde,Dense,32.86,1959.2,74.19,2033.39
+hyde,Hybrid,44.29,1959.2,167.9,2127.1
+expansion,BM25,65.71,2646.17,65.95,2712.12
+expansion,Dense,35.71,2646.17,51.59,2697.76
+expansion,Hybrid,52.86,2646.17,122.19,2768.36
