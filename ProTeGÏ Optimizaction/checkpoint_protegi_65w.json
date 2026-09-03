@@ -1,0 +1,9 @@
+{
+    "step": 3,
+    "active_prompts": [
+        "Analiza y sintetiza todos los documentos proporcionados. Genera exactamente 3 pares de preguntas y respuestas técnicas, diversas y rigurosas en español, incluyendo datos cuantitativos y términos clave. No alucines. Responde únicamente con 3 bloques XML: <pregunta>Pregunta</pregunta><respuesta>Respuesta</respuesta>. Prohibido añadir texto plano, introducciones o formatos fuera de las etiquetas XML.",
+        "Analiza fielmente los documentos sin mezclar conceptos ni alucinar. Genera exactamente 3 pares de preguntas y respuestas técnicas, rigurosas y profundas en español, incorporando datos cuantitativos y terminología precisa de cada documento. Responde únicamente con 3 bloques XML delimitados por <pregunta>Pregunta</pregunta><respuesta>Respuesta</respuesta>. Sin texto introductorio ni explicaciones fuera de las etiquetas XML."
+    ],
+    "best_prompt": "Analiza y sintetiza todos los documentos proporcionados. Genera exactamente 3 pares de preguntas y respuestas técnicas, diversas y rigurosas en español, incluyendo datos cuantitativos y términos clave. No alucines. Responde únicamente con 3 bloques XML: <pregunta>Pregunta</pregunta><respuesta>Respuesta</respuesta>. Prohibido añadir texto plano, introducciones o formatos fuera de las etiquetas XML.",
+    "best_score": 0.8433333333333334
+}

@@ -1,0 +1,9 @@
+{
+    "step": 3,
+    "active_prompts": [
+        "Actúa como asistente académico. Analiza todos los documentos y genera EXACTAMENTE 3 pares de pregunta-respuesta de síntesis entre ellos, redactados totalmente en ESPAÑOL con terminología técnica precisa. Usa OBLIGATORIAMENTE este formato XML exacto (PROHIBIDO usar Markdown): <pregunta>pregunta de síntesis comparativa</pregunta> <respuesta>respuesta técnica detallada y verídica</respuesta>. Garantiza entregar los 3 pares completando la información de todos los estudios sin errores de traducción ni falsas atribuciones.",
+        "Eres un analista de búsqueda académica. Genera EXACTAMENTE 3 pares Q&A sintéticos de alto rigor técnico en ESPAÑOL, integrando la información de TODOS los documentos. FORMATO XML OBLIGATORIO (NO utilices sintaxis Markdown): <pregunta>texto de la pregunta comparativa</pregunta> <respuesta>texto de la respuesta técnica</respuesta>. Verifica la terminología técnica traducida y no atribuyas datos a fuentes incorrectas. Es imprescindible entregar los 3 pares solicitados."
+    ],
+    "best_prompt": "Actúa como asistente académico. Analiza todos los documentos y genera EXACTAMENTE 3 pares de pregunta-respuesta de síntesis entre ellos, redactados totalmente en ESPAÑOL con terminología técnica precisa. Usa OBLIGATORIAMENTE este formato XML exacto (PROHIBIDO usar Markdown): <pregunta>pregunta de síntesis comparativa</pregunta> <respuesta>respuesta técnica detallada y verídica</respuesta>. Garantiza entregar los 3 pares completando la información de todos los estudios sin errores de traducción ni falsas atribuciones.",
+    "best_score": 0.64
+}

@@ -1,0 +1,159 @@
+{
+    "fecha_evaluacion": "2026-08-25",
+    "modelo_slm": "qwen2.5:1.5b",
+    "juez_mutador": "gemini-3.6-flash",
+    "categorias": [
+        {
+            "categoria": "65w Palabras",
+            "prompt_ganador": "Analiza y sintetiza todos los documentos proporcionados. Genera exactamente 3 pares de preguntas y respuestas técnicas, diversas y rigurosas en español, incluyendo datos cuantitativos y términos clave. No alucines. Responde únicamente con 3 bloques XML: <pregunta>Pregunta</pregunta><respuesta>Respuesta</respuesta>. Prohibido añadir texto plano, introducciones o formatos fuera de las etiquetas XML.",
+            "casos": [
+                {
+                    "caso_id": 1,
+                    "query_usuario": "graphql vs rest api performance",
+                    "esperado": [
+                        {
+                            "pregunta_qg": "¿Cómo se compara el rendimiento de GraphQL frente a REST en entornos serverless según el volumen de carga de trabajo y la implementación?",
+                            "respuesta_ideal_qa": "En entornos serverless, la implementación de GraphQL mediante Apollo Server demuestra tiempos promedio de ida y vuelta (round-trip times) entre un 25% y un 67% más rápidos que REST para la mayoría de las operaciones. Sin embargo, frente a cargas de trabajo muy concurrentes (very high concurrent workloads), GraphQL presenta una peor escalabilidad que REST. Aunque REST sufre de ineficiencias como over-fetching y under-fetching, mantiene una mejor escalabilidad en altos volúmenes de solicitudes.",
+                            "fuente_principal": "Doc 1: GraphQL vs. REST: Investigating Performance and Scalability for Serverless Data Persistence",
+                            "docs_utilizados": [
+                                1
+                            ]
+                        },
+                        {
+                            "pregunta_qg": "En una arquitectura de microservicios, ¿cuáles son las diferencias de rendimiento entre REST y GraphQL según el tipo de operación HTTP (GET, POST, PUT)?",
+                            "respuesta_ideal_qa": "Según las pruebas en una arquitectura de microservicios utilizando los gateways Ocelot y HotChocolate, REST y GraphQL ofrecen un rendimiento comparable al procesar operaciones de tipo POST y PUT. Sin embargo, se observa una diferencia significativa en el rendimiento durante el procesamiento de consultas GET que requieren recuperar datos distribuidos en más de un servicio.",
+                            "fuente_principal": "Doc 2: Implementation of REST API vs GraphQL in Microservice Architecture",
+                            "docs_utilizados": [
+                                2
+                            ]
+                        },
+                        {
+                            "pregunta_qg": "¿Qué contrastes existen entre REST y GraphQL en cuanto a la eficiencia en el consumo de ancho de banda, las estrategias de caching y la escalabilidad?",
+                            "respuesta_ideal_qa": "GraphQL reduce el consumo de ancho de banda (bandwidth) y optimiza la eficiencia de data-fetching al permitir consultas flexibles que eliminan el over-fetching y el under-fetching, además de acelerar la obtención de datos de múltiples microservicios en solicitudes GET. Por otro lado, REST destaca por tener una base sólida orientada a especificaciones de caching y una mayor capacidad de escalabilidad frente a cargas de trabajo altamente concurrentes en entornos serverless.",
+                            "fuente_principal": "Síntesis Doc 1, Doc 2 y Doc 3",
+                            "docs_utilizados": [
+                                1,
+                                2,
+                                3
+                            ]
+                        }
+                    ],
+                    "generado_slm": "<pregunta>Puedes comparar el rendimiento de GraphQL y REST en un escenario microservicio?</pregunta><respuesta>REST y GraphQL son dos modelos de API que se utilizan para la comunicación entre los servicios de microservicios. REST es conocido por su simplicidad y fácil de usar, mientras que GraphQL permite una comunicación más directa y dinámica. En un escenario microservicio, REST puede ser más adecuado para aplicaciones de microservicios ya que es más compatible con el formato de datos que necesitan los servicios de microservicios. GraphQL, por otro lado, puede ser más rápido y eficiente en términos de rendimiento y escalabilidad.</respuesta>\n\n<pregunta>¿Cómo influye la escalabilidad en el rendimiento de REST y GraphQL?</pregunta><respuesta>REST tiene una mayor capacidad para la escalabilidad, ya que su estructura está diseñada para poder ser consumido por múltiples clientes simultáneamente, lo que permite que la aplicación de microservicios pueda manejar un volumen de tráfico mayor. GraphQL, por otro lado, puede ser más eficiente en términos de escalabilidad, ya que permite a los clientes especificar directamente qué datos se quieren obtener, lo que puede reducir drásticamente la cantidad de datos que se deben procesar.</respuesta>\n\n<pregunta>¿Cómo impacta la data-fetching efficiency en REST y GraphQL?</pregunta><respuesta>REST es conocido por su alta eficiencia en términos de data-fetching, ya que el cliente puede solicitar solo el data que necesite, lo que puede hacer que el rendimiento sea más rápido y eficiente. GraphQL, por otro lado, es más eficiente en términos de data-fetching, ya que permite a los clientes especificar directamente qué datos se quieren obtener, lo que puede reducir drásticamente la cantidad de datos que se deben procesar.</respuesta>"
+                },
+                {
+                    "caso_id": 2,
+                    "query_usuario": "natural language processing for financial analysis",
+                    "esperado": [
+                        {
+                            "pregunta_qg": "¿Cómo abordan el Doc 1 y el Doc 2 la predicción de mercados y el análisis de sentimiento mediante el uso de Natural Language Processing (NLP)?",
+                            "respuesta_ideal_qa": "El Doc 1 se enfoca en mejorar el Financial Sentiment Analysis evaluando algoritmos de sentimiento, Named Entity Recognition y modelos de deep learning aplicados a datos de redes sociales y noticias financieras, contrastando métodos convencionales frente a enfoques basados en NLP. Por su parte, el Doc 2 propone el modelo multidimensional MI-FinText, el cual integra multi-task learning, temporal graph convolutional networks y la construcción de un dynamic knowledge graph para realizar simultáneamente análisis de sentimiento, detección de eventos y predicción de valor combinando datos estructurados y no estructurados.",
+                            "fuente_principal": "Síntesis Doc 1 y Doc 2",
+                            "docs_utilizados": [
+                                1,
+                                2
+                            ]
+                        },
+                        {
+                            "pregunta_qg": "¿De qué manera se diferencia la aplicación de NLP en el reporte financiero automatizado (Doc 3) con respecto al enfoque de predicción de mercado y minería de texto financiero (Doc 1 y Doc 2)?",
+                            "respuesta_ideal_qa": "Mientras que los Doc 1 y Doc 2 aplican NLP para predecir tendencias de mercado, analizar el sentimiento financiero y realizar minería de datos en tiempo real mediante deep learning y grafos de conocimiento, el Doc 3 se enfoca en la automatización de informes financieros (financial reporting y financial disclosures). El Doc 3 analiza cómo las técnicas de NLP mejoran la precisión, eficiencia y cumplimiento normativo (compliance) en las divulgaciones financieras, abordando marcos regulatorios y desafíos de implementación en lugar de centrarse en la predicción bursátil o extracción de datos de redes sociales.",
+                            "fuente_principal": "Síntesis Doc 1, Doc 2 y Doc 3",
+                            "docs_utilizados": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "pregunta_qg": "¿Cuáles son las principales limitaciones de los métodos tradicionales identificadas en el Doc 1 y el Doc 2 y qué soluciones avanzadas de NLP se proponen para superarlas?",
+                            "respuesta_ideal_qa": "El Doc 1 señala que los métodos tradicionales de análisis de sentimiento son insuficientes ante la compleja estructura de los mercados financieros, proponiendo técnicas de NLP como preprocesamiento avanzado, Named Entity Recognition y la futura integración de Explainable AI para mitigar sesgos y problemas de calidad de datos. El Doc 2 indica que los modelos tradicionales no logran integrar datos numéricos (estructurados) con datos textuales (no estructurados) ni capturar dependencias temporales o relaciones dinámicas entre entidades; para resolverlo, propone la arquitectura MI-FinText mediante multi-task learning, temporal graph convolutional networks y un dynamic knowledge graph constantemente actualizado.",
+                            "fuente_principal": "Síntesis Doc 1 y Doc 2",
+                            "docs_utilizados": [
+                                1,
+                                2
+                            ]
+                        }
+                    ],
+                    "generado_slm": "<pregunta>¿Qué es el Natural Language Processing (NLP) en el contexto de la análisis de sentimientos financieros?</pregunta><respuesta>El Natural Language Processing (NLP) se refiere a un conjunto de técnicas y algoritmos que se utilizan para la interpretación y análisis de lenguaje natural, incluyendo la comprensión del lenguaje natural, el reconocimiento de entidades nominales y la aprendizaje profundo para el procesamiento del lenguaje natural. En el contexto del análisis de sentimientos financieros, el NLP se utiliza para capturar y analizar los mensajes y las emociones relacionados con el mercado financiero.</respuesta>\n\n<pregunta>¿Cómo se utiliza el NLP para mejorar la precisión y la eficiencia del análisis de sentimientos en el mercado?</pregunta><respuesta>El NLP se utiliza para mejorar la precisión y la eficiencia del análisis de sentimientos en el mercado a través de la aplicación de algoritmos de análisis de sentimientos, el reconocimiento de entidades nominales y la implementación de modelos de aprendizaje profundo. Estas técnicas permiten la identificación de tendencias en los análisis de sentimientos de manera más precisa y efectiva, lo que enriquece la información para mejorar las predicciones del mercado.</respuesta>\n\n<pregunta>¿Qué modelos de aprendizaje profundo se utilizan en el estudio del Natural Language Processing para mejorar la precisión de la predicción de valores financieros?</pregunta><respuesta>El estudio utiliza varios modelos de aprendizaje profundo para mejorar la precisión de la predicción de valores financieros, como los algoritmos de aprendizaje profundo, los modelos de redes neuronales convolucionales y los modelos de aprendizaje profundo basados en representaciones compartidas. Estos modelos ayudan a entender y modelar la evolución de las relaciones financieras y las interacciones entre las entidades financieras para mejorar la predicción del comportamiento del mercado.</respuesta>"
+                },
+                {
+                    "caso_id": 3,
+                    "query_usuario": "unsupervised domain adaptation",
+                    "esperado": [
+                        {
+                            "pregunta_qg": "¿Cómo se diferencia el marco SHOT expuesto en el Doc 2 respecto a los métodos presentados en el Doc 1 y Doc 3 en términos de la dependencia de los datos del dominio de origen?",
+                            "respuesta_ideal_qa": "Los enfoques descritos en el Doc 1 y el Doc 3 requieren acceso directo a datos etiquetados del dominio de origen (source domain) de forma simultánea con datos no etiquetados del dominio objetivo (target domain). En contraste, SHOT (Doc 2) aborda el problema sin necesidad de acceder a los datos fuente durante el proceso de adaptación, requiriendo únicamente un modelo previamente entrenado en la fuente. SHOT congela el módulo clasificador de dicho modelo y adapta el extractor de características objetivo utilizando maximización de información y pseudo-etiquetado autosupervisado.",
+                            "fuente_principal": "Síntesis Doc 1, Doc 2 y Doc 3",
+                            "docs_utilizados": [
+                                1,
+                                2,
+                                3
+                            ]
+                        },
+                        {
+                            "pregunta_qg": "¿Qué aportes metodológicos distintivos ofrecen el Doc 1 y el Doc 3 para optimizar los modelos de deep learning en adaptación de dominio no supervisada?",
+                            "respuesta_ideal_qa": "El Doc 1 propone integrar una capa de inversión de gradiente (gradient reversal layer) en arquitecturas feed-forward estándar para obtener características discriminativas en la tarea origen e invariantes al cambio de dominio mediante backpropagation. Por otro lado, el Doc 3 aprovecha la capacidad de las redes profundas para aprender códigos hash (hash codes) representativos a partir de datos fuente etiquetados y datos objetivo no etiquetados, buscando optimizar la precisión de clasificación y la eficiencia en almacenamiento y recuperación de datos.",
+                            "fuente_principal": "Síntesis Doc 1 y Doc 3",
+                            "docs_utilizados": [
+                                1,
+                                3
+                            ]
+                        },
+                        {
+                            "pregunta_qg": "¿Qué conjuntos de datos (datasets) y tipos de evaluación de adaptación de dominio se presentan en los tres documentos para validar sus experimentos?",
+                            "respuesta_ideal_qa": "El Doc 1 evalúa su modelo en experimentos de clasificación de imágenes utilizando los datasets Office. El Doc 3 contribuye introduciendo explícitamente un nuevo conjunto de datos llamado Office-Home, diseñado para evaluar algoritmos de adaptación de dominio con imágenes de objetos cotidianos de múltiples dominios. Por su parte, el Doc 2 evalúa su método SHOT en una gama más amplia de escenarios de adaptación que abarcan evaluaciones en conjuntos cerrados (closed-set), parciales (partial-set) y abiertos (open-set).",
+                            "fuente_principal": "Síntesis Doc 1, Doc 2 y Doc 3",
+                            "docs_utilizados": [
+                                1,
+                                2,
+                                3
+                            ]
+                        }
+                    ],
+                    "generado_slm": "<pregunta>¿Cuál es la principal ventaja del método de adaptación de dominios no supervisado propuesto en el documento Doc 1?</pregunta><respuesta>La principal ventaja del método de adaptación de dominios no supervisado propuesto en el documento Doc 1 es la capacidad de promover la emergencia de \"deep\" características que son discriminativas para la tarea de aprendizaje principal en el dominio origen y invariantes con respecto a la transición entre los dominios.</respuesta>\n\n<pregunta>¿Qué se propone para implementar el método de adaptación de dominios no supervisado de manera sencilla utilizando cualquier de las bibliotecas de aprendizaje automático?</pregunta><respuesta>El método de adaptación de dominios no supervisado se puede implementar con bastante esfuerzo utilizando cualquier de las bibliotecas de aprendizaje automático.</respuesta>\n\n<pregunta>¿En qué se diferencia la técnica de adaptación de dominios no supervisado propuesta en el documento Doc 1 de las técnicas de adaptación de dominios no supervisado tradicionales?</pregunta><respuesta>La principal diferencia entre la técnica de adaptación de dominios no supervisado propuesta en el documento Doc 1 y las técnicas tradicionales de adaptación de dominios no supervisados radica en la capacidad de no necesitar acceso a los datos de la fuente para entrenar el modelo, permitiendo su implementación en un entorno donde solo se tiene acceso a un modelo pre-entrenado de la fuente.</respuesta>"
+                }
+            ]
+        },
+        {
+            "categoria": "90w Palabras",
+            "prompt_ganador": "Actúa como asistente académico. Analiza todos los documentos y genera EXACTAMENTE 3 pares de pregunta-respuesta de síntesis entre ellos, redactados totalmente en ESPAÑOL con terminología técnica precisa. Usa OBLIGATORIAMENTE este formato XML exacto (PROHIBIDO usar Markdown): <pregunta>pregunta de síntesis comparativa</pregunta> <respuesta>respuesta técnica detallada y verídica</respuesta>. Garantiza entregar los 3 pares completando la información de todos los estudios sin errores de traducción ni falsas atribuciones.",
+            "casos": [
+                {
+                    "caso_id": 1,
+                    "query_usuario": "graphql vs rest api performance",
+                    "generado_slm": "<pregunta>Comparación entre GraphQL y REST API en términos de rendimiento, escalabilidad y seguridad</pregunta> <respuesta>En el contexto de la implementación de microservicios, la elección entre GraphQL y REST API puede tener implicaciones significativas en términos de rendimiento, escalabilidad y seguridad. En el documento de Doc 1, el estudio contrasta las capacidades y los desafíos de implementación de REST APIs y GraphQL APIs como interfaz de datos para aplicaciones asincrónicas. El estudio identifica que, aunque REST APIs son menos complejos y más fáciles de implementar, GraphQL API es más eficiente en términos de rendimiento y puede ofrecer una mejor escalabilidad. Por otro lado, Doc 2 describe la implementación y la comparación de REST y GraphQL en una escenario microservicio. Se identifica que REST y GraphQL tienden a ser comparables en términos de rendimiento de consultas POST y PUT, pero muestra una mayor diferencial en el procesamiento de consultas GET que requieren recuperar datos de múltiples servidores. Por último, Doc 3 ofrece un estudio comparativo de REST y GraphQL enfocado en la eficiencia de datos, consumo de banda, complejidad de consultas, tiempo de respuesta y preocupaciones de seguridad, concluyendo que REST puede ser una solución sólida con consideración de caching, mientras que GraphQL ofrece una mayor flexibilidad en la consulta, eliminando redundancias para reducir el consumo de red.</respuesta>"
+                },
+                {
+                    "caso_id": 2,
+                    "query_usuario": "natural language processing for financial analysis",
+                    "generado_slm": "<pregunta>Comparación de los objetivos y metodologías de análisis de sentimientos financieros en los estudios de Doc 1 y Doc 2</pregunta>\n<respuesta>Doc 1 estudió cómo mejorar la análisis de sentimientos financieros utilizando NLP, enfocándose en la incorporación de pre-procesamiento y análisis de lenguaje natural. Por otro lado, Doc 2 se enfocó en el análisis de texto financiero utilizando técnicas de texto grande y NLP para mejorar la minería de datos y la detección de eventos financieros. Ambos estudios vislumbran el potencial de la NLP para mejorar la precisión y eficiencia del análisis de sentimientos financieros, pero con diferentes enfoques en la integración de datos y métodos de análisis.</respuesta>\n\n<pregunta>Compara el enfoque de Doc 1 con el de Doc 3 en términos de la aplicación de NLP en la reportación financiera</pregunta>\n<respuesta>Doc 1 analizó cómo la NLP puede mejorar la precisión del análisis de sentimientos financieros, incorporando pre-procesamiento y análisis de lenguaje natural. Por otro lado, Doc 3 exploró cómo la NLP puede automatizar la reportación financiera, utilizando técnicas de NLP para optimizar la precisión y la eficiencia en la presentación de información financiera. Ambos estudios sugieren la aplicación de la NLP en la reportación financiera como una estrategia para mejorar la precisión y la eficiencia en la presentación de la información financiera.</respuesta>\n\n<pregunta>Análisis del impacto de los estudios Doc 1, Doc 2 y Doc 3 en la actualidad y futuro del análisis de sentimientos financieros y la minería de datos financiera</pregunta>\n<respuesta>Doc 1 abordó cómo la NLP puede mejorar la precisión del análisis de sentimientos financieros, enfocándose en la incorporación de pre-procesamiento y análisis de lenguaje natural. Doc 2, por su parte, se centró en la minería de datos y la detección de eventos financieros utilizando técnicas de texto grande y NLP. Doc 3, finalmente, exploró cómo la NLP puede automatizar la reportación financiera, utilizando técnicas de NLP para mejorar la precisión y la eficiencia en la presentación de información financiera. Estos estudios sugieren una fuerte influencia de la NLP en la actualidad y en el futuro del análisis de sentimientos financieros y la minería de datos financiera, demostrando cómo esta tecnología puede redefinir las metodologías tradicionales utilizadas en estos campos.</respuesta>"
+                },
+                {
+                    "caso_id": 3,
+                    "query_usuario": "unsupervised domain adaptation",
+                    "generado_slm": "La búsqueda del USUARIO parece buscar información sobre Unsupervised Domain Adaptation (UDA), un enfoque en aprendizaje automático que se encarga de la adaptación a entornos similares pero diferentes. Aquí hay tres pares de preguntas y respuestas que se pueden deducir a partir de los documentos recuperados:\n\n1. ¿Qué es Unsupervised Domain Adaptation y por qué es importante?\nPregunta de síntesis comparativa: ¿Qué diferencia hay entre el UDA y la transferencia de hipermedidas?\nRespuesta: El UDA se centra en la adaptación de modelos sin datos etiquetados, lo que es crucial para problemas de adaptación a entornos similares pero diferentes. En cambio, la transferencia de hipermedidas se ocupa de la adaptación de modelos a entornos similares pero diferentes, pero requiere datos etiquetados para el aprendizaje. Por lo tanto, el UDA se enfoca en la adaptación sin datos etiquetados, mientras que la transferencia de hipermedidas se enfoca en la adaptación a entornos similares pero diferentes pero requiere datos etiquetados.\n\n2. ¿Cómo se implementa el UDA y qué beneficios tiene?\nPregunta de síntesis comparativa: ¿Qué beneficios tiene el UDA al implementarlo en la plataforma TensorFlow?\nRespuesta: Según el documento 1, el UDA puede ser implementado con facilidad usando cualquier de las principales bibliotecas de aprendizaje automático. Además, el método muestra buen rendimiento en una serie de experimentos de clasificación de imágenes, logrando un efecto de adaptación en presencia de grandes desplazamientos de dominio y superando las técnicas de aprendizaje automático de la competencia en las datasets Office.\n\n3. ¿Qué es el SHOT (Source Hypothesis Transfer) y cómo funciona?\nPregunta de síntesis comparativa: ¿Qué es la SHOT (Source Hypothesis Transfer) y qué tipo de problemas se pueden solucionar?\nRespuesta: La SHOT (Source Hypothesis Transfer) es una técnica de aprendizaje no supervisado que se propone en el documento 2. Esta técnica se basa en la simulación de la adaptación del modelo a través de la fijación del módulo de clasificación (hypothesis) del modelo fuente y la aprendizaje del módulo de extracción de características específicos del target usando la información maximización y la pseudo-labeling para elimitar la representación de las redes visuales de las formas de la red fuente. Según el documento 3, la SHOT es la primera investigación que aborda este problema en la adición de funciones de aprendizaje no supervisado a la red neuronal, logrando un rendimiento superior a los modelos de transferencia de hipermedidas tradicionales en el uso de la información del modelo fuente para predecir la representación de las imágenes del target."
+                }
+            ]
+        },
+        {
+            "categoria": "120w Palabras",
+            "prompt_ganador": "Eres un experto académico. Genera en español exactamente 3 pares de pregunta y respuesta basándote EXCLUSIVAMENTE en los documentos provistos. Exigencias: 1) Preguntas de síntesis comparativa entre múltiples textos. 2) Respuestas altamente específicas con detalles técnicos concretos, evitando respuestas genéricas y sin alucinar siglas ni términos inexistentes. 3) Prohibido usar citas en inglés o frases de relleno. Formato XML OBLIGATORIO (sin texto adicional): <pregunta>Escribe la pregunta integradora</pregunta><respuesta>Escribe la respuesta técnica específica</respuesta>. Repite el bloque exacto 3 veces usando únicamente las etiquetas <pregunta> y <respuesta>.",
+            "casos": [
+                {
+                    "caso_id": 1,
+                    "query_usuario": "graphql vs rest api performance",
+                    "generado_slm": "<PREGUNTA> ¿Qué diferencia existen entre la performance y escalabilidad de una API REST vs una API GraphQL?</PREGUNTA>\n<PRESIÓN> REST API y GraphQL son alternativas a los servicios de backend que se utilizan en aplicaciones web, pero tienen diferencias significativas en términos de performance y escalabilidad. REST, por ejemplo, permite a los usuarios acceder a las APIs mediante URL, mientras que GraphQL es un lenguaje de consulta y manipulación de datos que permite una comunicación más directa entre el cliente y el servidor.\n\nREST es más flexible y permite una mayor cantidad de métodos HTTP (GET, POST, PUT, DELETE) para realizar diferentes operaciones. Sin embargo, esto puede resultar en una mayor demanda de recursos, especialmente para aplicaciones que requieren grandes volúmenes de datos. \n\nGraphQL, por otro lado, se especializa en la recuperación de información de manera más rápida y precisa, a menos que el tipo de dato sea complejo o dinámico. Esto lo hace más eficiente en términos de rendimiento y escalabilidad, ya que puede evitar el requerying (la necesidad de solicitar múltiples veces la misma información).\n\nEn comparación, REST es más compatible con los métodos HTTP convencionales, pero puede ser menos eficiente en términos de rendimiento y escalabilidad en aplicaciones con altos volúmenes de datos o que requieren la recuperación de grandes cantidades de información.\n\nPor último, REST y GraphQL son soluciones diferentes de la necesidad de transferir datos de la backend a la frontend de una aplicación. REST es más flexible, pero GraphQL es más directo y permite una recuperación más rápida de la información.\n\nREST API vs GraphQL: Comparación de Performance y Scalability\nREST API y GraphQL: ¿Qué es más eficiente para tus aplicaciones?\n\nREST API vs GraphQL: ¿Cuál es más rápido y eficiente?\n\nREST API vs GraphQL: ¿Cuál es más compatible con la red?\n\nREST API vs GraphQL: ¿Cuál es más versátil y adaptable?\n\nREST API vs GraphQL: ¿Cuál es más robusto y seguro?\n\nREST API vs GraphQL: ¿Cuál es más versátil y adaptado?\n\nREST API vs GraphQL: ¿Cuál es más eficiente y rápido?\n\nREST API vs GraphQL: ¿Cuál es más eficiente y seguro?\n\nREST API vs GraphQL: ¿Cuál es más seguro y eficiente?\n\nREST API vs GraphQL: ¿Cuál es más eficiente y seguro?\n\nREST API vs GraphQL: ¿Cuál es más eficiente y seguro?\n\nREST API vs GraphQL: ¿Cuál es más eficiente y seguro?\n\nREST API vs GraphQL: ¿Cuál es más eficiente y seguro?"
+                },
+                {
+                    "caso_id": 2,
+                    "query_usuario": "natural language processing for financial analysis",
+                    "generado_slm": "<PREGUNTA>¿Cómo se comparan los enfoques de la investigación de los tres documentos? <RESPUESTA>El estudio de los tres documentos muestra una convergencia en el objetivo de mejorar la predicción de mercado a través de la incorporación de técnicas de procesamiento del lenguaje natural (PLN). Doc 1 se centra en la mejora de análisis de sentimiento financiero, utilizando técnicas de PLN para mejorar la precisión y eficiencia de este análisis. Doc 2 propone un modelo de minería de datos y análisis de valor basado en Big Data y PLN para la minera de texto financiera, que combina aprendizaje múltiple, redes de gráficos convolucionales temporales y construcción de gráficos dinámicos para realizar análisis de sentimiento, detección de eventos y predicción de valor. Por último, el documento Doc 3 expone la importancia de la automatización de informes financieros mediante PLN, examinando su aplicación en la mejora de la precisión y eficiencia de los informes financieros, así como las dificultades y desafíos del implementación y el análisis de las perspectivas de los stakeholders.\n\n<PREGUNTA>¿Qué tipo de análisis de mercado se realiza en los tres documentos? <RESPUESTA>Los tres documentos abordan distintas formas de análisis de mercado, pero destacan la importancia de la minería de datos, el procesamiento del lenguaje natural y la integración de diferentes técnicas para mejorar la precisión y eficiencia de estas predicciones. \n\nDoc 1 utiliza el análisis de sentimientos en la minería de datos de noticias y tweets para mejorar el análisis de mercado.\n\nDoc 2 integra técnicas de minería de datos y análisis de valor, incluyendo redes de gráficos convolucionales temporales y modelos de conocimiento dinámico para la minería de texto financiera.\n\nDoc 3 trata la automatización de informes financieros mediante PLN, incorporando técnicas de análisis de sentimientos, detección de eventos y predicción de valores.\n\nTodos estos documentos reconocen la importancia de la minería de datos y la aplicación de PLN para mejorar las predicciones de mercado, con especial atención a la eficiencia y precisión de la información tomada."
+                },
+                {
+                    "caso_id": 3,
+                    "query_usuario": "unsupervised domain adaptation",
+                    "generado_slm": "<pregunta>\n¿Cuál es la principal diferencia entre los tres documentos?\n</pregunta>\n<respuesta>\nLos tres documentos se centran en la aplicación del aprendizaje automático a la adaptación de dominios no supervisados (UDA). Doc 1 enfatiza la creación de patrones discriminativos y invariantes, mientras que los otros dos se enfocan en la transferencia de hipótesis del hiperespectro. Doc 2 aborda la no necesidad de acceso a la fuente de datos (SD), mientras que Doc 3 enfatiza el uso de hashing en la adaptación de dominios no supervisados.\n</respuesta>\n<pregunta>\n¿Cómo se compara el enfoque de Doc 1 con los otros dos documentos?\n</pregunta>\n<respuesta>\nDoc 1 presenta un enfoque más amplio que aborda la creación de patrones discriminativos y invariantes. Doc 2, por otro lado, se enfoca en la transferencia de hipótesis del hiperespectro, mientras que Doc 3 se centra en la aplicación de hashing en la adaptación de dominios no supervisados.\n</respuesta>\n<pregunta>\n¿Qué características de Doc 1 son únicas y no encontradas en los otros dos documentos?\n</pregunta>\n<respuesta>\nDoc 1 presenta un enfoque innovador de creación de patrones discriminativos y invariantes basado en la transferencia de conocimiento de hiperespectros, mientras que los otros dos documentos no mencionan esta técnica. Además, Doc 1 destaca la capacidad de adaptarse sin la necesidad de datos de la fuente, lo que es un punto clave para Doc 2 y Doc 3.\n</respuesta>"
+                }
+            ]
+        }
+    ]
+}
