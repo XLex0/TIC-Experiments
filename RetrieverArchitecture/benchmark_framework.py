@@ -33,7 +33,7 @@ class QueryTransformer:
     def __init__(self, llm_model: str, output_dir: str):
         self.llm_model = llm_model
         self.output_dir = output_dir
-        self.kw_model = KeyBERT("all-MiniLM-L6-v2")
+        self.kw_model = KeyBERT("all-MiniLM-L6-v2") //  gemma 2b gemma 4eb  qwen3.5: 9b llama3.2:latest
         # El caché se guarda dentro de la carpeta del modelo
         self.cache_file = os.path.join(self.output_dir, "queries_cache.json")
 
